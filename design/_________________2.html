@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+
+<html class="light" dir="rtl" lang="fa"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>افزودن دانش‌آموز | آزمون‌یار</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary": "#ffffff",
+            "surface-container-low": "#f2f3ff",
+            "surface-tint": "#0053db",
+            "background": "#faf8ff",
+            "surface-container": "#eaedff",
+            "surface-dim": "#d2d9f4",
+            "tertiary": "#943700",
+            "on-error-container": "#93000a",
+            "on-tertiary-fixed-variant": "#7d2d00",
+            "surface-bright": "#faf8ff",
+            "on-secondary-fixed-variant": "#173bab",
+            "outline-variant": "#c3c6d7",
+            "inverse-on-surface": "#eef0ff",
+            "secondary-container": "#708cfd",
+            "surface-container-lowest": "#ffffff",
+            "on-primary": "#ffffff",
+            "on-surface-variant": "#434655",
+            "on-secondary-container": "#00217a",
+            "on-background": "#131b2e",
+            "primary-container": "#2563eb",
+            "on-primary-container": "#eeefff",
+            "on-error": "#ffffff",
+            "surface": "#faf8ff",
+            "on-surface": "#131b2e",
+            "secondary": "#3755c3",
+            "on-primary-fixed": "#00174b",
+            "secondary-fixed": "#dde1ff",
+            "primary-fixed": "#dbe1ff",
+            "primary": "#004ac6",
+            "outline": "#737686",
+            "surface-container-high": "#e2e7ff",
+            "surface-container-highest": "#dae2fd",
+            "on-tertiary-fixed": "#360f00",
+            "on-primary-fixed-variant": "#003ea8",
+            "secondary-fixed-dim": "#b8c4ff",
+            "on-secondary": "#ffffff",
+            "error": "#ba1a1a",
+            "inverse-primary": "#b4c5ff",
+            "primary-fixed-dim": "#b4c5ff",
+            "tertiary-container": "#bc4800",
+            "tertiary-fixed": "#ffdbcd",
+            "surface-variant": "#dae2fd",
+            "tertiary-fixed-dim": "#ffb596",
+            "inverse-surface": "#283044",
+            "error-container": "#ffdad6",
+            "on-tertiary-container": "#ffede6",
+            "on-secondary-fixed": "#001453"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xl": "2rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem",
+            "space-md": "1rem",
+            "margin": "1.5rem",
+            "gutter": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-lg": ["Vazirmatn"],
+            "label-md": ["Vazirmatn"],
+            "title-lg": ["Vazirmatn"],
+            "body-lg": ["Vazirmatn"],
+            "body-md": ["Vazirmatn"],
+            "label-lg": ["Vazirmatn"],
+            "title-md": ["Vazirmatn"],
+            "body-sm": ["Vazirmatn"],
+            "headline-md": ["Vazirmatn"],
+            "headline-sm": ["Vazirmatn"],
+            "label-sm": ["Vazirmatn"]
+          },
+          "fontSize": {
+            "headline-lg": ["32px", { "lineHeight": "48px", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "18px", "fontWeight": "500" }],
+            "title-lg": ["18px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "body-md": ["14px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-sm": ["13px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-md": ["24px", { "lineHeight": "36px", "fontWeight": "700" }],
+            "headline-sm": ["20px", { "lineHeight": "30px", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Vazirmatn', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col">
+<div class="flex flex-1 min-h-0">
+<!-- SideNavBar (RTL Right-Hand Persistent Sidebar) -->
+<aside class="hidden lg:flex flex-col justify-between w-64 h-screen sticky top-0 p-4 bg-surface-container-lowest dark:bg-inverse-surface border-l border-outline-variant dark:border-outline shadow-sm dark:shadow-none shrink-0 z-30" id="sidebar">
+<div>
+<!-- Brand Header -->
+<div class="flex items-center gap-3 px-2 py-3 mb-6">
+<div class="w-10 h-10 rounded-xl bg-primary-container flex items-center justify-center text-on-primary shadow-sm">
+<span class="material-symbols-outlined">school</span>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary dark:text-inverse-primary font-bold">آزمون‌یار</div>
+<div class="font-label-md text-label-md text-on-surface-variant">پنل مدیریت آموزشی</div>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav aria-label="منوی اصلی" class="flex flex-col gap-1.5">
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-on-surface-variant dark:text-surface-variant pr-3 hover:bg-surface-container-low dark:hover:bg-surface-variant hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-200 active:scale-98 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]">dashboard</span>
+<span>داشبورد</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-on-surface-variant dark:text-surface-variant pr-3 hover:bg-surface-container-low dark:hover:bg-surface-variant hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-200 active:scale-98 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]">quiz</span>
+<span>آزمون‌ها</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-on-surface-variant dark:text-surface-variant pr-3 hover:bg-surface-container-low dark:hover:bg-surface-variant hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-200 active:scale-98 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]">library_books</span>
+<span>بانک سوالات</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-on-surface-variant dark:text-surface-variant pr-3 hover:bg-surface-container-low dark:hover:bg-surface-variant hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-200 active:scale-98 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]">analytics</span>
+<span>کارنامه و تحلیل</span>
+</a>
+<a aria-current="page" class="flex items-center gap-3 py-2.5 rounded-lg bg-surface-container-low text-primary dark:text-inverse-primary font-bold border-r-2 border-primary dark:border-inverse-primary pr-3 transition-all duration-200 active:scale-98 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">group</span>
+<span>مدیریت کاربران</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-on-surface-variant dark:text-surface-variant pr-3 hover:bg-surface-container-low dark:hover:bg-surface-variant hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-200 active:scale-98 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+<span>تنظیمات</span>
+</a>
+</nav>
+</div>
+<!-- Footer Tab -->
+<div class="pt-4 border-t border-outline-variant">
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-error pr-3 hover:bg-error-container/40 transition-all duration-200 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+<span>خروج</span>
+</a>
+</div>
+</aside>
+<!-- Main Column -->
+<div class="flex-1 flex flex-col min-w-0">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-40 w-full h-16 bg-surface-container-lowest dark:bg-inverse-surface shadow-sm dark:shadow-none">
+<div class="h-full px-4 md:px-6 max-w-7xl mx-auto flex items-center justify-between gap-4">
+<!-- Right Side: Mobile Menu + Breadcrumbs -->
+<div class="flex items-center gap-3 min-w-0">
+<button aria-label="باز کردن منو" class="lg:hidden p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-colors duration-200" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<!-- Breadcrumbs -->
+<nav aria-label="مسیر راهنما" class="flex items-center gap-1.5 text-on-surface-variant font-label-md text-label-md sm:font-label-lg sm:text-label-lg truncate">
+<a class="hover:text-primary transition-colors" href="#">داشبورد</a>
+<span class="text-outline">‹</span>
+<a class="hover:text-primary transition-colors" href="#">مدیریت دانش‌آموزان</a>
+<span class="text-outline">‹</span>
+<span class="text-on-surface font-semibold truncate">افزودن دانش‌آموز</span>
+</nav>
+</div>
+<!-- Left Side: Actions + Profile -->
+<div class="flex items-center gap-2 sm:gap-3 shrink-0">
+<button aria-label="اعلان‌ها" class="relative p-2 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-primary-container"></span>
+</button>
+<div class="flex items-center gap-2.5 pr-2 border-r border-outline-variant">
+<img alt="تصویر پروفایل کاربر" class="w-9 h-9 rounded-full object-cover border border-outline-variant" data-alt="A clean, modern minimalist portrait avatar of a Persian academic administrator in smart casual attire, set against a soft light-blue and white studio background with gentle diffused lighting, matching a high-clarity educational SaaS aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXHd8PDKRaMRgnpqprIr3Wql89FIYY7o2UKJLjG77HapOkSt9hyJuXM-0J1b018fDfMhM1_IwgDw1SZSJXcpk6UK53fbuW0x0ZKSlDaqV7TUcQrQ6Sbzazx_fCt9ShrL_nCCmBrsS_w7i4R22hdYz8yApRFR50HrhXm0xXv2z_xz1WjYao3z5G2V0XAE1QLERPNGzjrhw0yc-uTN_S8x2jC1DO3qi8SXXZtUjtWN0"/>
+<div class="hidden sm:block text-right">
+<div class="font-label-lg text-label-lg text-on-surface leading-tight">سارا محمدی</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">مدیر سیستم</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-7xl mx-auto p-4 md:p-6">
+<!-- Page Header -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+<div>
+<h1 class="font-headline-md text-headline-md text-on-surface">افزودن دانش‌آموز</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">اطلاعات فردی، مشخصات تحصیلی و دسترسی حساب کاربری دانش‌آموز جدید را وارد کنید.</p>
+</div>
+<a class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface hover:bg-surface-container-low transition-colors font-label-lg text-label-lg self-start sm:self-auto" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+<span>بازگشت به لیست دانش‌آموزان</span>
+</a>
+</div>
+<!-- 12-Column Grid -->
+<form class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start" id="add-student-form">
+<!-- Main Form Column (8 cols) -->
+<div class="lg:col-span-8 flex flex-col gap-6">
+<!-- Section 1: اطلاعات فردی -->
+<section class="bg-surface-container-lowest rounded-xl border border-outline-variant shadow-sm p-6">
+<div class="flex items-center gap-2.5 pb-4 mb-5 border-b border-outline-variant">
+<div class="w-8 h-8 rounded-lg bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">person</span>
+</div>
+<h2 class="font-title-lg text-title-lg text-on-surface">اطلاعات فردی</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="first-name">نام <span class="text-error">*</span></label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-shadow" id="first-name" placeholder="مثال: علی" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="last-name">نام خانوادگی <span class="text-error">*</span></label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-shadow" id="last-name" placeholder="مثال: رضایی" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="national-id">کد ملی <span class="text-error">*</span></label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface font-body-md text-body-md tabular-nums focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-shadow" id="national-id" inputmode="numeric" maxlength="10" placeholder="۱۰ رقم بدون خط تیره" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="mobile">شماره موبایل <span class="text-error">*</span></label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface text-right font-body-md text-body-md tabular-nums focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-shadow" dir="ltr" id="mobile" inputmode="tel" placeholder="09123456789" required="" type="tel"/>
+</div>
+<div class="sm:col-span-2">
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="email">ایمیل</label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface text-right font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-shadow" dir="ltr" id="email" placeholder="student@example.com" type="email"/>
+</div>
+</div>
+</section>
+<!-- Section 2: اطلاعات تحصیلی -->
+<section class="bg-surface-container-lowest rounded-xl border border-outline-variant shadow-sm p-6">
+<div class="flex items-center gap-2.5 pb-4 mb-5 border-b border-outline-variant">
+<div class="w-8 h-8 rounded-lg bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">school</span>
+</div>
+<h2 class="font-title-lg text-title-lg text-on-surface">اطلاعات تحصیلی</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="grade">پایه تحصیلی <span class="text-error">*</span></label>
+<select class="w-full h-10 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-shadow" id="grade" required="">
+<option disabled="" selected="" value="">انتخاب پایه...</option>
+<option value="10">دهم</option>
+<option value="11">یازدهم</option>
+<option value="12">دوازدهم</option>
+</select>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="classroom">کلاس <span class="text-error">*</span></label>
+<select class="w-full h-10 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-shadow" id="classroom" required="">
+<option disabled="" selected="" value="">انتخاب کلاس...</option>
+<option value="A">کلاس الف (ریاضی)</option>
+<option value="B">کلاس ب (تجربی)</option>
+<option value="C">کلاس ج (انسانی)</option>
+</select>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="student-code">شماره دانش‌آموزی <span class="text-error">*</span></label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface font-body-md text-body-md tabular-nums focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-shadow" id="student-code" inputmode="numeric" placeholder="مثال: ۱۴۰۳۰۱۲۵" required="" type="text"/>
+</div>
+</div>
+</section>
+<!-- Section 3: وضعیت حساب -->
+<section class="bg-surface-container-lowest rounded-xl border border-outline-variant shadow-sm p-6">
+<div class="flex items-center gap-2.5 pb-4 mb-5 border-b border-outline-variant">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">verified_user</span>
+</div>
+<h2 class="font-title-lg text-title-lg text-on-surface">وضعیت حساب</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
+<!-- Active/Inactive Toggle -->
+<div class="flex items-center justify-between p-4 rounded-xl bg-surface-container-low border border-outline-variant">
+<div>
+<div class="font-label-lg text-label-lg text-on-surface">وضعیت حساب کاربری</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-0.5" id="status-desc">حساب کاربری دانش‌آموز فعال است</div>
+</div>
+<button aria-checked="true" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent bg-primary-container transition-colors duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-primary-container focus:ring-offset-2" id="status-toggle" role="switch" type="button">
+<span class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-on-primary shadow transition duration-200 ease-in-out -translate-x-5" id="status-knob"></span>
+</button>
+</div>
+<!-- Initial Password -->
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="initial-password">رمز عبور اولیه <span class="text-error">*</span></label>
+<div class="relative">
+<input class="w-full h-10 pl-10 pr-3 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface text-right font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-shadow" dir="ltr" id="initial-password" placeholder="حداقل ۸ کاراکتر" required="" type="password"/>
+<button aria-label="نمایش رمز عبور" class="absolute inset-y-0 left-0 px-3 flex items-center text-on-surface-variant hover:text-primary transition-colors" id="toggle-password" type="button">
+<span class="material-symbols-outlined text-[20px]" id="password-icon">visibility</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Form Actions -->
+<div class="flex items-center justify-end gap-3 pt-2">
+<button class="px-5 py-2.5 rounded-lg bg-surface-container-lowest text-on-surface border border-outline-variant hover:bg-surface-container-low transition-colors font-label-lg text-label-lg" type="button">
+                انصراف
+              </button>
+<button class="inline-flex items-center gap-2 px-6 py-2.5 rounded-lg bg-primary-container text-on-primary hover:bg-primary transition-colors shadow-sm font-label-lg text-label-lg" type="submit">
+<span class="material-symbols-outlined text-[18px]">check</span>
+<span>ذخیره اطلاعات</span>
+</button>
+</div>
+</div>
+<!-- Side Info / Summary Column (4 cols) -->
+<div class="lg:col-span-4 flex flex-col gap-6">
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant shadow-sm p-6">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">badge</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">پیش‌نمایش کارت دانش‌آموز</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">اطلاعات پس از ذخیره در سیستم ثبت می‌شود</p>
+</div>
+</div>
+<div class="space-y-3 pt-4 border-t border-outline-variant font-body-sm text-body-sm">
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant">نام و نام خانوادگی:</span>
+<span class="font-medium text-on-surface" id="preview-name">---</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant">پایه و کلاس:</span>
+<span class="font-medium text-on-surface" id="preview-grade">---</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant">وضعیت دسترسی:</span>
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full font-label-sm text-label-sm bg-primary-fixed text-primary" id="preview-status">فعال</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl border border-outline-variant p-5">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5">info</span>
+<div>
+<h4 class="font-title-md text-title-md text-on-surface mb-1">نکته امنیتی</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                    دانش‌آموز در اولین ورود خود به سامانه آزمون‌یار ملزم به تغییر رمز عبور اولیه خواهد بود.
+                  </p>
+</div>
+</div>
+</div>
+</div>
+</form>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface border-t border-outline-variant dark:border-outline mt-auto">
+<div class="w-full py-8 px-6 max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+<div class="font-body-sm text-body-sm text-on-surface-variant">
+            © ۱۴۰۳ آزمون‌یار. تمامی حقوق محفوظ است.
+          </div>
+<nav class="flex flex-wrap items-center gap-6 font-label-md text-label-md">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">امکانات</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">راهنمای کاربری</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">حریم خصوصی</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">تماس با ما</a>
+</nav>
+</div>
+</footer>
+</div>
+</div>
+<!-- Mobile Drawer Overlay -->
+<div aria-modal="true" class="fixed inset-0 z-50 hidden lg:hidden" id="mobile-drawer" role="dialog">
+<div class="fixed inset-0 bg-on-background/40 transition-opacity" id="drawer-backdrop"></div>
+<div class="fixed inset-y-0 right-0 w-64 bg-surface-container-lowest p-4 shadow-xl flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-4 mb-4 border-b border-outline-variant">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">آزمون‌یار</span>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low" id="close-drawer-btn" type="button">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<nav class="flex flex-col gap-1.5">
+<a class="flex items-center gap-3 py-2.5 px-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]">dashboard</span>
+<span>داشبورد</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 px-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]">quiz</span>
+<span>آزمون‌ها</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 px-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]">library_books</span>
+<span>بانک سوالات</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 px-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]">analytics</span>
+<span>کارنامه و تحلیل</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 px-3 rounded-lg bg-surface-container-low text-primary font-bold border-r-2 border-primary font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">group</span>
+<span>مدیریت کاربران</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 px-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+<span>تنظیمات</span>
+</a>
+</nav>
+</div>
+<a class="flex items-center gap-3 py-2.5 px-3 rounded-lg text-error hover:bg-error-container/40 font-label-lg text-label-lg border-t border-outline-variant pt-4" href="#">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+<span>خروج</span>
+</a>
+</div>
+</div>
+<script>
+    // Mobile Drawer Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    const closeDrawerBtn = document.getElementById('close-drawer-btn');
+    const drawerBackdrop = document.getElementById('drawer-backdrop');
+
+    function toggleDrawer(show) {
+      if (show) {
+        mobileDrawer.classList.remove('hidden');
+      } else {
+        mobileDrawer.classList.add('hidden');
+      }
+    }
+
+    mobileMenuBtn.addEventListener('click', () => toggleDrawer(true));
+    closeDrawerBtn.addEventListener('click', () => toggleDrawer(false));
+    drawerBackdrop.addEventListener('click', () => toggleDrawer(false));
+
+    // Account Status Toggle
+    const statusToggle = document.getElementById('status-toggle');
+    const statusKnob = document.getElementById('status-knob');
+    const statusDesc = document.getElementById('status-desc');
+    const previewStatus = document.getElementById('preview-status');
+    let isActive = true;
+
+    statusToggle.addEventListener('click', () => {
+      isActive = !isActive;
+      statusToggle.setAttribute('aria-checked', isActive);
+      if (isActive) {
+        statusToggle.classList.remove('bg-outline-variant');
+        statusToggle.classList.add('bg-primary-container');
+        statusKnob.classList.add('-translate-x-5');
+        statusKnob.classList.remove('translate-x-0');
+        statusDesc.textContent = 'حساب کاربری دانش‌آموز فعال است';
+        previewStatus.textContent = 'فعال';
+        previewStatus.className = 'inline-flex items-center px-2.5 py-0.5 rounded-full font-label-sm text-label-sm bg-primary-fixed text-primary';
+      } else {
+        statusToggle.classList.remove('bg-primary-container');
+        statusToggle.classList.add('bg-outline-variant');
+        statusKnob.classList.remove('-translate-x-5');
+        statusKnob.classList.add('translate-x-0');
+        statusDesc.textContent = 'حساب کاربری دانش‌آموز غیرفعال است';
+        previewStatus.textContent = 'غیرفعال';
+        previewStatus.className = 'inline-flex items-center px-2.5 py-0.5 rounded-full font-label-sm text-label-sm bg-error-container text-on-error-container';
+      }
+    });
+
+    // Password Visibility Toggle
+    const togglePasswordBtn = document.getElementById('toggle-password');
+    const passwordInput = document.getElementById('initial-password');
+    const passwordIcon = document.getElementById('password-icon');
+
+    togglePasswordBtn.addEventListener('click', () => {
+      const isPassword = passwordInput.getAttribute('type') === 'password';
+      passwordInput.setAttribute('type', isPassword ? 'text' : 'password');
+      passwordIcon.textContent = isPassword ? 'visibility_off' : 'visibility';
+    });
+
+    // Live Preview Updates
+    const firstNameInput = document.getElementById('first-name');
+    const lastNameInput = document.getElementById('last-name');
+    const gradeSelect = document.getElementById('grade');
+    const classroomSelect = document.getElementById('classroom');
+    const previewName = document.getElementById('preview-name');
+    const previewGrade = document.getElementById('preview-grade');
+
+    function updatePreview() {
+      const fullName = `${firstNameInput.value.trim()} ${lastNameInput.value.trim()}`.trim();
+      previewName.textContent = fullName || '---';
+
+      const gradeText = gradeSelect.selectedIndex > 0 ? gradeSelect.options[gradeSelect.selectedIndex].text : '';
+      const classText = classroomSelect.selectedIndex > 0 ? classroomSelect.options[classroomSelect.selectedIndex].text : '';
+      if (gradeText && classText) {
+        previewGrade.textContent = `${gradeText} - ${classText}`;
+      } else if (gradeText || classText) {
+        previewGrade.textContent = gradeText || classText;
+      } else {
+        previewGrade.textContent = '---';
+      }
+    }
+
+    firstNameInput.addEventListener('input', updatePreview);
+    lastNameInput.addEventListener('input', updatePreview);
+    gradeSelect.addEventListener('change', updatePreview);
+    classroomSelect.addEventListener('change', updatePreview);
+  </script>
+</body></html>

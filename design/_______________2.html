@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="fa"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>مدیریت پایه‌ها | آزمون‌یار</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary": "#ffffff",
+            "surface-container-low": "#f2f3ff",
+            "surface-tint": "#0053db",
+            "background": "#faf8ff",
+            "surface-container": "#eaedff",
+            "surface-dim": "#d2d9f4",
+            "tertiary": "#943700",
+            "on-error-container": "#93000a",
+            "on-tertiary-fixed-variant": "#7d2d00",
+            "surface-bright": "#faf8ff",
+            "on-secondary-fixed-variant": "#173bab",
+            "outline-variant": "#c3c6d7",
+            "inverse-on-surface": "#eef0ff",
+            "secondary-container": "#708cfd",
+            "surface-container-lowest": "#ffffff",
+            "on-primary": "#ffffff",
+            "on-surface-variant": "#434655",
+            "on-secondary-container": "#00217a",
+            "on-background": "#131b2e",
+            "primary-container": "#2563eb",
+            "on-primary-container": "#eeefff",
+            "on-error": "#ffffff",
+            "surface": "#faf8ff",
+            "on-surface": "#131b2e",
+            "secondary": "#3755c3",
+            "on-primary-fixed": "#00174b",
+            "secondary-fixed": "#dde1ff",
+            "primary-fixed": "#dbe1ff",
+            "primary": "#004ac6",
+            "outline": "#737686",
+            "surface-container-high": "#e2e7ff",
+            "surface-container-highest": "#dae2fd",
+            "on-tertiary-fixed": "#360f00",
+            "on-primary-fixed-variant": "#003ea8",
+            "secondary-fixed-dim": "#b8c4ff",
+            "on-secondary": "#ffffff",
+            "error": "#ba1a1a",
+            "inverse-primary": "#b4c5ff",
+            "primary-fixed-dim": "#b4c5ff",
+            "tertiary-container": "#bc4800",
+            "tertiary-fixed": "#ffdbcd",
+            "surface-variant": "#dae2fd",
+            "tertiary-fixed-dim": "#ffb596",
+            "inverse-surface": "#283044",
+            "error-container": "#ffdad6",
+            "on-tertiary-container": "#ffede6",
+            "on-secondary-fixed": "#001453"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xl": "2rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem",
+            "space-md": "1rem",
+            "margin": "1.5rem",
+            "gutter": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-lg": ["Vazirmatn"],
+            "label-md": ["Vazirmatn"],
+            "title-lg": ["Vazirmatn"],
+            "body-lg": ["Vazirmatn"],
+            "body-md": ["Vazirmatn"],
+            "label-lg": ["Vazirmatn"],
+            "title-md": ["Vazirmatn"],
+            "body-sm": ["Vazirmatn"],
+            "headline-md": ["Vazirmatn"],
+            "headline-sm": ["Vazirmatn"],
+            "label-sm": ["Vazirmatn"]
+          },
+          "fontSize": {
+            "headline-lg": ["32px", { "lineHeight": "48px", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "18px", "fontWeight": "500" }],
+            "title-lg": ["18px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "body-md": ["14px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-sm": ["13px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-md": ["24px", { "lineHeight": "36px", "fontWeight": "700" }],
+            "headline-sm": ["20px", { "lineHeight": "30px", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Vazirmatn', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<div class="min-h-screen flex">
+<!-- Desktop RTL SideNavBar -->
+<aside class="hidden lg:flex flex-col justify-between w-64 h-screen sticky top-0 p-4 border-l border-outline-variant bg-surface-container-lowest shadow-sm shrink-0">
+<div>
+<!-- Brand Header -->
+<div class="flex items-center gap-3 px-2 py-3 mb-6">
+<div class="w-10 h-10 rounded-xl bg-primary-container text-on-primary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined" data-icon="school" style="font-variation-settings: 'FILL' 1;">school</span>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold tracking-tight">آزمون‌یار</div>
+<div class="font-label-md text-label-md text-on-surface-variant">پنل مدیریت آموزشی</div>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav aria-label="منوی اصلی" class="space-y-1.5">
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-on-surface-variant pr-3 hover:bg-surface-container-low hover:text-on-surface transition-all duration-200 active:scale-98 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="dashboard">dashboard</span>
+<span>داشبورد</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-on-surface-variant pr-3 hover:bg-surface-container-low hover:text-on-surface transition-all duration-200 active:scale-98 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="quiz">quiz</span>
+<span>آزمون‌ها</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-on-surface-variant pr-3 hover:bg-surface-container-low hover:text-on-surface transition-all duration-200 active:scale-98 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="library_books">library_books</span>
+<span>بانک سوالات</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-on-surface-variant pr-3 hover:bg-surface-container-low hover:text-on-surface transition-all duration-200 active:scale-98 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="analytics">analytics</span>
+<span>کارنامه و تحلیل</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-on-surface-variant pr-3 hover:bg-surface-container-low hover:text-on-surface transition-all duration-200 active:scale-98 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="group">group</span>
+<span>مدیریت کاربران</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-primary font-bold border-r-2 border-primary pr-3 bg-surface-container-low/70 transition-all duration-200 active:scale-98 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="settings" style="font-variation-settings: 'FILL' 1;">settings</span>
+<span>تنظیمات</span>
+</a>
+</nav>
+</div>
+<!-- Footer Logout -->
+<div class="pt-4 border-t border-outline-variant/60">
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-on-surface-variant pr-3 hover:bg-error-container/40 hover:text-error transition-all duration-200 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="logout">logout</span>
+<span>خروج</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col min-w-0">
+<!-- Sticky Top Bar -->
+<header class="sticky top-0 z-30 h-16 bg-surface-container-lowest/95 backdrop-blur-sm shadow-sm px-4 md:px-6 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<button aria-label="باز کردن منو" class="lg:hidden p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<!-- Breadcrumbs -->
+<nav aria-label="مسیر راهنما" class="flex items-center gap-2 font-body-md text-body-md">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">داشبورد</a>
+<span class="text-outline-variant">/</span>
+<span class="text-on-surface font-semibold">مدیریت پایه‌ها</span>
+</nav>
+</div>
+<!-- Trailing Actions -->
+<div class="flex items-center gap-3">
+<button aria-label="اعلان‌ها" class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-primary-container"></span>
+</button>
+<div class="h-6 w-px bg-outline-variant/60 hidden sm:block"></div>
+<button class="flex items-center gap-2.5 p-1.5 rounded-xl hover:bg-surface-container-low transition-colors" type="button">
+<img class="w-8 h-8 rounded-full object-cover border border-outline-variant" data-alt="A clean, modern, minimalist portrait avatar of an Iranian academic administrator in formal smart-casual attire, set against a soft light-blue and white studio background with high-key natural lighting, matching a crisp light-mode educational SaaS interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiJA-PCWYf-TqVIlWV8VlqH-hFVP9dAw4ThlPGun1K0-RQxbSi4HVV6SypHpldUSNJt4BjM76HWhgM3x9yXtuaNz3daaelbX67yHiZk0_qcUQXw_Or4UUhhxo2AcBg3p9byczYFtbtQuCxvEUis6g0Yh7DIZrrTJ4qOD1BetbzX4NWVsHI9olU13rNtdDJFrWvRKC98CTaUZQ9frsQ73rOeaW1uqd3UC3G1JQJwd4"/>
+<div class="hidden sm:block text-right">
+<div class="font-label-lg text-label-lg text-on-surface leading-none">دکتر سارا محمدی</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">مدیر سیستم</div>
+</div>
+</button>
+</div>
+</header>
+<!-- Page Canvas -->
+<main class="flex-1 p-4 md:p-6 max-w-7xl w-full mx-auto space-y-6">
+<!-- Page Header -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div>
+<h1 class="font-headline-md text-headline-md text-on-surface">مدیریت پایه‌ها</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">تعریف، ویرایش و سازمان‌دهی پایه‌های تحصیلی، کلاس‌ها و ظرفیت دانش‌آموزان</p>
+</div>
+<button class="inline-flex items-center justify-center gap-2 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg px-4 py-2.5 rounded-lg shadow-sm transition-all duration-200 active:scale-95 shrink-0" id="open-add-modal-btn" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="add">add</span>
+<span>+ افزودن پایه جدید</span>
+</button>
+</div>
+<!-- 3 Summary Stat Cards -->
+<section aria-label="آمار کلی پایه‌ها" class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
+<!-- Stat 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant/70 rounded-xl p-5 shadow-sm flex items-center justify-between">
+<div>
+<div class="font-label-md text-label-md text-on-surface-variant">کل پایه‌ها</div>
+<div class="font-headline-lg text-headline-lg text-on-surface mt-1 tabular-nums">۶ <span class="font-body-md text-body-md text-on-surface-variant font-normal">پایه</span></div>
+</div>
+<div class="w-12 h-12 rounded-xl bg-primary-fixed text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[26px]" data-icon="layers">layers</span>
+</div>
+</div>
+<!-- Stat 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant/70 rounded-xl p-5 shadow-sm flex items-center justify-between">
+<div>
+<div class="font-label-md text-label-md text-on-surface-variant">پایه‌های فعال</div>
+<div class="font-headline-lg text-headline-lg text-on-surface mt-1 tabular-nums">۵ <span class="font-body-md text-body-md text-on-surface-variant font-normal">پایه فعال</span></div>
+</div>
+<div class="w-12 h-12 rounded-xl bg-surface-container-high text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[26px]" data-icon="check_circle">check_circle</span>
+</div>
+</div>
+<!-- Stat 3 -->
+<div class="bg-surface-container-lowest border border-outline-variant/70 rounded-xl p-5 shadow-sm flex items-center justify-between">
+<div>
+<div class="font-label-md text-label-md text-on-surface-variant">کل دانش‌آموزان</div>
+<div class="font-headline-lg text-headline-lg text-on-surface mt-1 tabular-nums">۱,۴۸۰ <span class="font-body-md text-body-md text-on-surface-variant font-normal">نفر</span></div>
+</div>
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed text-on-secondary-fixed-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[26px]" data-icon="groups">groups</span>
+</div>
+</div>
+</section>
+<!-- Data Table Card -->
+<section class="bg-surface-container-lowest border border-outline-variant/70 rounded-xl shadow-sm overflow-hidden">
+<!-- Table Toolbar -->
+<div class="p-4 md:p-5 border-b border-outline-variant/60 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<div class="relative w-full sm:w-72">
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none" data-icon="search">search</span>
+<input class="w-full h-10 pr-10 pl-3 rounded-lg border border-outline-variant bg-surface-container-lowest font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/70 focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-shadow" id="grade-search" placeholder="جستجو در پایه‌ها..." type="text"/>
+</div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<span>نمایش ۶ پایه تحصیلی</span>
+</div>
+</div>
+<!-- Responsive Table -->
+<div class="overflow-x-auto">
+<table class="w-full text-right border-collapse">
+<thead>
+<tr class="bg-surface-container-low/70 border-b border-outline-variant/70">
+<th class="py-3.5 px-5 font-label-md text-label-md text-on-surface-variant">نام پایه</th>
+<th class="py-3.5 px-5 font-label-md text-label-md text-on-surface-variant">مقطع تحصیلی</th>
+<th class="py-3.5 px-5 font-label-md text-label-md text-on-surface-variant">تعداد کلاس‌ها</th>
+<th class="py-3.5 px-5 font-label-md text-label-md text-on-surface-variant">تعداد دانش‌آموزان</th>
+<th class="py-3.5 px-5 font-label-md text-label-md text-on-surface-variant">وضعیت</th>
+<th class="py-3.5 px-5 font-label-md text-label-md text-on-surface-variant text-left">عملیات</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/50 font-body-md text-body-md" id="grades-table-body">
+<!-- Row 1: دهم -->
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-4 px-5 font-semibold text-on-surface">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-lg bg-primary-fixed text-primary font-label-lg text-label-lg flex items-center justify-center">۱۰</span>
+<span>دهم</span>
+</div>
+</td>
+<td class="py-4 px-5 text-on-surface-variant">متوسطه دوم</td>
+<td class="py-4 px-5 text-on-surface tabular-nums">۱۲ کلاس</td>
+<td class="py-4 px-5 text-on-surface tabular-nums">۳۲۰ دانش‌آموز</td>
+<td class="py-4 px-5">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                      فعال
+                    </span>
+</td>
+<td class="py-4 px-5 text-left">
+<div class="inline-flex items-center gap-1">
+<button aria-label="ویرایش پایه دهم" class="p-2 rounded-lg text-on-surface-variant hover:text-primary hover:bg-primary-fixed/50 transition-colors" title="ویرایش" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="edit">edit</span>
+</button>
+<button aria-label="حذف پایه دهم" class="p-2 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container/50 transition-colors" title="حذف" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="delete">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2: یازدهم -->
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-4 px-5 font-semibold text-on-surface">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-lg bg-primary-fixed text-primary font-label-lg text-label-lg flex items-center justify-center">۱۱</span>
+<span>یازدهم</span>
+</div>
+</td>
+<td class="py-4 px-5 text-on-surface-variant">متوسطه دوم</td>
+<td class="py-4 px-5 text-on-surface tabular-nums">۱۰ کلاس</td>
+<td class="py-4 px-5 text-on-surface tabular-nums">۲۸۵ دانش‌آموز</td>
+<td class="py-4 px-5">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                      فعال
+                    </span>
+</td>
+<td class="py-4 px-5 text-left">
+<div class="inline-flex items-center gap-1">
+<button aria-label="ویرایش پایه یازدهم" class="p-2 rounded-lg text-on-surface-variant hover:text-primary hover:bg-primary-fixed/50 transition-colors" title="ویرایش" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="edit">edit</span>
+</button>
+<button aria-label="حذف پایه یازدهم" class="p-2 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container/50 transition-colors" title="حذف" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="delete">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3: دوازدهم -->
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-4 px-5 font-semibold text-on-surface">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-lg bg-primary-fixed text-primary font-label-lg text-label-lg flex items-center justify-center">۱۲</span>
+<span>دوازدهم</span>
+</div>
+</td>
+<td class="py-4 px-5 text-on-surface-variant">متوسطه دوم</td>
+<td class="py-4 px-5 text-on-surface tabular-nums">۱۱ کلاس</td>
+<td class="py-4 px-5 text-on-surface tabular-nums">۳۱۰ دانش‌آموز</td>
+<td class="py-4 px-5">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                      فعال
+                    </span>
+</td>
+<td class="py-4 px-5 text-left">
+<div class="inline-flex items-center gap-1">
+<button aria-label="ویرایش پایه دوازدهم" class="p-2 rounded-lg text-on-surface-variant hover:text-primary hover:bg-primary-fixed/50 transition-colors" title="ویرایش" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="edit">edit</span>
+</button>
+<button aria-label="حذف پایه دوازدهم" class="p-2 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container/50 transition-colors" title="حذف" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="delete">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4: نهم -->
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-4 px-5 font-semibold text-on-surface">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-lg bg-secondary-fixed text-secondary font-label-lg text-label-lg flex items-center justify-center">۹</span>
+<span>نهم</span>
+</div>
+</td>
+<td class="py-4 px-5 text-on-surface-variant">متوسطه اول</td>
+<td class="py-4 px-5 text-on-surface tabular-nums">۸ کلاس</td>
+<td class="py-4 px-5 text-on-surface tabular-nums">۲۱۵ دانش‌آموز</td>
+<td class="py-4 px-5">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                      فعال
+                    </span>
+</td>
+<td class="py-4 px-5 text-left">
+<div class="inline-flex items-center gap-1">
+<button aria-label="ویرایش پایه نهم" class="p-2 rounded-lg text-on-surface-variant hover:text-primary hover:bg-primary-fixed/50 transition-colors" title="ویرایش" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="edit">edit</span>
+</button>
+<button aria-label="حذف پایه نهم" class="p-2 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container/50 transition-colors" title="حذف" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="delete">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 5: هشتم -->
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-4 px-5 font-semibold text-on-surface">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-lg bg-secondary-fixed text-secondary font-label-lg text-label-lg flex items-center justify-center">۸</span>
+<span>هشتم</span>
+</div>
+</td>
+<td class="py-4 px-5 text-on-surface-variant">متوسطه اول</td>
+<td class="py-4 px-5 text-on-surface tabular-nums">۷ کلاس</td>
+<td class="py-4 px-5 text-on-surface tabular-nums">۱۹۰ دانش‌آموز</td>
+<td class="py-4 px-5">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                      فعال
+                    </span>
+</td>
+<td class="py-4 px-5 text-left">
+<div class="inline-flex items-center gap-1">
+<button aria-label="ویرایش پایه هشتم" class="p-2 rounded-lg text-on-surface-variant hover:text-primary hover:bg-primary-fixed/50 transition-colors" title="ویرایش" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="edit">edit</span>
+</button>
+<button aria-label="حذف پایه هشتم" class="p-2 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container/50 transition-colors" title="حذف" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="delete">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 6: هفتم (Inactive example) -->
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-4 px-5 font-semibold text-on-surface">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg flex items-center justify-center">۷</span>
+<span>هفتم</span>
+</div>
+</td>
+<td class="py-4 px-5 text-on-surface-variant">متوسطه اول</td>
+<td class="py-4 px-5 text-on-surface tabular-nums">۶ کلاس</td>
+<td class="py-4 px-5 text-on-surface tabular-nums">۱۶۰ دانش‌آموز</td>
+<td class="py-4 px-5">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+                      غیرفعال
+                    </span>
+</td>
+<td class="py-4 px-5 text-left">
+<div class="inline-flex items-center gap-1">
+<button aria-label="ویرایش پایه هفتم" class="p-2 rounded-lg text-on-surface-variant hover:text-primary hover:bg-primary-fixed/50 transition-colors" title="ویرایش" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="edit">edit</span>
+</button>
+<button aria-label="حذف پایه هفتم" class="p-2 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container/50 transition-colors" title="حذف" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="delete">delete</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</main>
+</div>
+</div>
+<!-- Add Grade Modal -->
+<div aria-labelledby="modal-title" aria-modal="true" class="fixed inset-0 z-50 hidden items-center justify-center bg-on-surface/40 backdrop-blur-xs p-4" id="add-grade-modal" role="dialog">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl shadow-xl w-full max-w-md overflow-hidden">
+<div class="flex items-center justify-between px-6 py-4 border-b border-outline-variant/60">
+<h2 class="font-title-lg text-title-lg text-on-surface" id="modal-title">افزودن پایه جدید</h2>
+<button aria-label="بستن" class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" id="close-modal-btn" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="close">close</span>
+</button>
+</div>
+<form class="p-6 space-y-4" id="add-grade-form">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="grade-name-input">نام پایه تحصیلی</label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container" id="grade-name-input" placeholder="مثلاً: ششم" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="grade-level-input">مقطع تحصیلی</label>
+<select class="w-full h-10 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container" id="grade-level-input">
+<option value="متوسطه دوم">متوسطه دوم</option>
+<option value="متوسطه اول">متوسطه اول</option>
+<option value="ابتدایی">ابتدایی</option>
+</select>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="grade-classes-input">تعداد کلاس‌ها</label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest font-body-md text-body-md text-on-surface tabular-nums focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container" id="grade-classes-input" min="1" type="number" value="4"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="grade-students-input">تعداد دانش‌آموزان</label>
+<input class="w-full h-10 px-3 rounded-lg border border-outline-variant bg-surface-container-lowest font-body-md text-body-md text-on-surface tabular-nums focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container" id="grade-students-input" min="0" type="number" value="120"/>
+</div>
+</div>
+<div class="flex items-center justify-end gap-3 pt-4 border-t border-outline-variant/60">
+<button class="px-4 py-2 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface font-label-lg text-label-lg hover:bg-surface-container-low transition-colors" id="cancel-modal-btn" type="button">انصراف</button>
+<button class="px-4 py-2 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg transition-colors" type="submit">ذخیره پایه</button>
+</div>
+</form>
+</div>
+</div>
+<script>
+    (function () {
+      const modal = document.getElementById('add-grade-modal');
+      const openBtn = document.getElementById('open-add-modal-btn');
+      const closeBtn = document.getElementById('close-modal-btn');
+      const cancelBtn = document.getElementById('cancel-modal-btn');
+      const searchInput = document.getElementById('grade-search');
+      const tableBody = document.getElementById('grades-table-body');
+
+      function openModal() {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+
+      function closeModal() {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+
+      if (openBtn) openBtn.addEventListener('click', openModal);
+      if (closeBtn) closeBtn.addEventListener('click', closeModal);
+      if (cancelBtn) cancelBtn.addEventListener('click', closeModal);
+
+      if (modal) {
+        modal.addEventListener('click', function (e) {
+          if (e.target === modal) closeModal();
+        });
+      }
+
+      if (searchInput && tableBody) {
+        searchInput.addEventListener('input', function (e) {
+          const query = e.target.value.trim();
+          const rows = tableBody.querySelectorAll('tr');
+          rows.forEach(function (row) {
+            const text = row.textContent || '';
+            row.style.display = text.includes(query) ? '' : 'none';
+          });
+        });
+      }
+    })();
+  </script>
+</body></html>

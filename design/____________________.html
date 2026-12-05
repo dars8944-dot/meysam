@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" dir="rtl" lang="fa"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>راهنمای استفاده | آزمون‌یار</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary-fixed": "#360f00",
+            "on-surface": "#131b2e",
+            "on-secondary-container": "#00217a",
+            "on-primary-fixed-variant": "#003ea8",
+            "tertiary-fixed-dim": "#ffb596",
+            "on-secondary-fixed": "#001453",
+            "secondary-fixed": "#dde1ff",
+            "secondary-fixed-dim": "#b8c4ff",
+            "error": "#ba1a1a",
+            "on-error": "#ffffff",
+            "secondary": "#3755c3",
+            "primary-fixed": "#dbe1ff",
+            "surface-container-highest": "#dae2fd",
+            "secondary-container": "#708cfd",
+            "primary-container": "#2563eb",
+            "surface-bright": "#faf8ff",
+            "on-background": "#131b2e",
+            "surface-container-low": "#f2f3ff",
+            "on-primary-fixed": "#00174b",
+            "tertiary-fixed": "#ffdbcd",
+            "surface-dim": "#d2d9f4",
+            "tertiary-container": "#bc4800",
+            "background": "#faf8ff",
+            "on-surface-variant": "#434655",
+            "surface": "#faf8ff",
+            "surface-container-lowest": "#ffffff",
+            "primary": "#004ac6",
+            "surface-container": "#eaedff",
+            "on-primary-container": "#eeefff",
+            "inverse-primary": "#b4c5ff",
+            "outline-variant": "#c3c6d7",
+            "on-primary": "#ffffff",
+            "surface-tint": "#0053db",
+            "on-error-container": "#93000a",
+            "primary-fixed-dim": "#b4c5ff",
+            "on-tertiary-fixed-variant": "#7d2d00",
+            "error-container": "#ffdad6",
+            "inverse-on-surface": "#eef0ff",
+            "on-tertiary-container": "#ffede6",
+            "on-tertiary": "#ffffff",
+            "on-secondary-fixed-variant": "#173bab",
+            "outline": "#737686",
+            "surface-container-high": "#e2e7ff",
+            "tertiary": "#943700",
+            "inverse-surface": "#283044",
+            "surface-variant": "#dae2fd",
+            "on-secondary": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin": "1.5rem",
+            "gutter": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Vazirmatn"],
+            "body-md": ["Vazirmatn"],
+            "title-lg": ["Vazirmatn"],
+            "body-lg": ["Vazirmatn"],
+            "headline-md": ["Vazirmatn"],
+            "title-md": ["Vazirmatn"],
+            "label-md": ["Vazirmatn"],
+            "body-sm": ["Vazirmatn"],
+            "label-lg": ["Vazirmatn"],
+            "headline-lg": ["Vazirmatn"],
+            "headline-sm": ["Vazirmatn"]
+          },
+          "fontSize": {
+            "label-sm": ["11px", { "lineHeight": "16px", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "title-lg": ["18px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "headline-md": ["24px", { "lineHeight": "36px", "fontWeight": "700" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "18px", "fontWeight": "500" }],
+            "body-sm": ["13px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+            "headline-lg": ["32px", { "lineHeight": "48px", "fontWeight": "700" }],
+            "headline-sm": ["20px", { "lineHeight": "30px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Vazirmatn', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col antialiased">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-40 w-full bg-surface-container-lowest dark:bg-inverse-surface shadow-sm dark:shadow-none">
+<div class="w-full flex items-center justify-between px-4 md:px-6 max-w-7xl mx-auto h-16">
+<!-- Right: Brand & Search -->
+<div class="flex items-center gap-6">
+<a class="flex items-center gap-2.5 font-headline-sm text-headline-sm text-primary dark:text-inverse-primary font-extrabold tracking-tight" href="#">
+<span class="w-9 h-9 rounded-xl bg-primary-container text-on-primary-container flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[20px]">school</span>
+</span>
+<span>آزمون‌یار</span>
+</a>
+<!-- Desktop Navigation Links -->
+<nav class="hidden md:flex items-center gap-6 mr-4">
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 py-1" href="#features">امکانات</a>
+<a class="font-label-lg text-label-lg text-primary dark:text-inverse-primary font-bold border-b-2 border-primary dark:border-inverse-primary pb-1 transition-colors duration-200" href="#guide">راهنمای کاربری</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 py-1" href="#login">ورود</a>
+</nav>
+</div>
+<!-- Left: Actions -->
+<div class="flex items-center gap-3">
+<button aria-label="اعلان‌ها" class="p-2 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<a class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors duration-200 active:scale-95 shadow-sm" href="#start">
+          شروع رایگان
+        </a>
+<button aria-label="منو" class="md:hidden p-2 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors duration-200 active:scale-95" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Drawer -->
+<div class="hidden md:hidden bg-surface-container-lowest px-4 pb-4 pt-2 shadow-md" id="mobile-menu">
+<nav class="flex flex-col gap-2">
+<a class="px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-primary" href="#features">امکانات</a>
+<a class="px-3 py-2 rounded-lg font-label-lg text-label-lg bg-surface-container-low text-primary font-bold" href="#guide">راهنمای کاربری</a>
+<a class="px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-primary" href="#login">ورود</a>
+<a class="mt-2 text-center px-4 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg" href="#start">شروع رایگان</a>
+</nav>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-7xl mx-auto px-4 md:px-6 py-8 md:py-12">
+<!-- Hero & Search Section -->
+<section class="relative rounded-xl bg-surface-container-lowest border border-outline-variant p-6 md:p-10 mb-10 shadow-sm overflow-hidden">
+<div class="relative z-10 max-w-3xl mx-auto text-center">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm mb-4">
+<span class="material-symbols-outlined text-[16px]">menu_book</span>
+          مرکز آموزش و پشتیبانی
+        </span>
+<h1 class="font-headline-lg text-headline-lg text-on-surface mb-3">
+          راهنمای استفاده از آزمون‌یار
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+          تمامی مراحل ورود، برگزاری آزمون آنلاین، طراحی سوال و تحلیل کارنامه را بر اساس نقش خود در سامانه بیاموزید.
+        </p>
+<!-- Search Bar -->
+<div class="relative max-w-xl mx-auto">
+<span class="material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">search</span>
+<input class="w-full h-12 pr-11 pl-4 rounded-xl border border-outline-variant bg-surface-bright text-on-surface font-body-md text-body-md placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-all" id="guide-search" placeholder="جستجو در راهنما..." type="search"/>
+</div>
+</div>
+</section>
+<!-- Role Tabs -->
+<section class="mb-10">
+<div aria-label="انتخاب نقش کاربری" class="flex flex-wrap items-center justify-center gap-3 mb-8" role="tablist">
+<button aria-selected="true" class="role-tab flex items-center gap-2 px-5 py-3 rounded-xl font-label-lg text-label-lg transition-all duration-200 bg-primary-container text-on-primary shadow-sm" data-role="manager" role="tab" type="button">
+<span class="material-symbols-outlined text-[20px]">admin_panel_settings</span>
+<span>راهنمای مدیر</span>
+</button>
+<button aria-selected="false" class="role-tab flex items-center gap-2 px-5 py-3 rounded-xl font-label-lg text-label-lg transition-all duration-200 bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container-low hover:text-primary" data-role="teacher" role="tab" type="button">
+<span class="material-symbols-outlined text-[20px]">cast_for_education</span>
+<span>راهنمای دبیر</span>
+</button>
+<button aria-selected="false" class="role-tab flex items-center gap-2 px-5 py-3 rounded-xl font-label-lg text-label-lg transition-all duration-200 bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container-low hover:text-primary" data-role="student" role="tab" type="button">
+<span class="material-symbols-outlined text-[20px]">person</span>
+<span>راهنمای دانش‌آموز</span>
+</button>
+</div>
+<!-- Step-by-Step Accordion / Cards -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start" id="steps-container">
+<!-- Left/Main Column: Numbered Step Accordions (8 cols) -->
+<div class="lg:col-span-8 space-y-4">
+<!-- Step 1 -->
+<div class="step-card searchable-item rounded-xl bg-surface-container-lowest border border-outline-variant shadow-sm overflow-hidden transition-all duration-200">
+<button aria-expanded="true" class="accordion-trigger w-full flex items-center justify-between gap-4 p-5 md:p-6 text-right hover:bg-surface-container-low/50 transition-colors" type="button">
+<div class="flex items-center gap-4">
+<span class="w-10 h-10 rounded-xl bg-primary-fixed text-on-primary-fixed font-title-md text-title-md flex items-center justify-center shrink-0">۱</span>
+<div>
+<h2 class="font-title-lg text-title-lg text-on-surface">۱. ورود به سامانه</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 step-subtitle" data-manager="ورود با کد پرسنلی مدیر و تایید دو مرحله‌ای" data-student="ورود سریع با کد ملی یا شماره همراه" data-teacher="ورود به پنل دبیران و مدیریت کلاس‌ها">ورود با کد پرسنلی مدیر و تایید دو مرحله‌ای</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant accordion-icon transition-transform duration-200 rotate-180">expand_more</span>
+</button>
+<div class="accordion-content px-5 md:px-6 pb-6 pt-2 border-t border-outline-variant/60">
+<div class="step-body font-body-md text-body-md text-on-surface-variant space-y-3" data-manager="&lt;p&gt;برای ورود به پنل مدیریت آموزشگاه، ابتدا وارد صفحه ورود شده و کد پرسنلی و رمز عبور خود را وارد کنید. در صورت فعال بودن تایید دو مرحله‌ای، کد پیامکی ارسال شده را ثبت نمایید.&lt;/p&gt;&lt;ul class='list-disc pr-5 space-y-1.5'&gt;&lt;li&gt;امکان تعریف سطوح دسترسی برای معاونین آموزشی&lt;/li&gt;&lt;li&gt;مشاهده وضعیت کلی کلاس‌ها و آزمون‌های فعال در داشبورد&lt;/li&gt;&lt;/ul&gt;" data-student="&lt;p&gt;دانش‌آموزان عزیز برای ورود به سامانه کافی است کد ملی یا شماره همراه ثبت‌شده در مدرسه را وارد کنند. رمز عبور اولیه توسط آموزشگاه در اختیار شما قرار می‌گیرد.&lt;/p&gt;&lt;ul class='list-disc pr-5 space-y-1.5'&gt;&lt;li&gt;امکان بازیابی رمز عبور از طریق پیامک&lt;/li&gt;&lt;li&gt;دسترسی مستقیم به آزمون‌های فعال روز&lt;/li&gt;&lt;/ul&gt;" data-teacher="&lt;p&gt;دبیران گرامی می‌توانند با نام کاربری دریافتی از مدیر آموزشگاه وارد پنل اختصاصی خود شوند. پس از ورود، لیست دروس و کلاس‌های تخصیص‌یافته نمایش داده می‌شود.&lt;/p&gt;&lt;ul class='list-disc pr-5 space-y-1.5'&gt;&lt;li&gt;تنظیم پروفایل و اطلاعات تماس&lt;/li&gt;&lt;li&gt;بررسی تقویم آزمون‌های پیش‌رو&lt;/li&gt;&lt;/ul&gt;">
+<p>برای ورود به پنل مدیریت آموزشگاه، ابتدا وارد صفحه ورود شده و کد پرسنلی و رمز عبور خود را وارد کنید. در صورت فعال بودن تایید دو مرحله‌ای، کد پیامکی ارسال شده را ثبت نمایید.</p>
+<ul class="list-disc pr-5 space-y-1.5">
+<li>امکان تعریف سطوح دسترسی برای معاونین آموزشی</li>
+<li>مشاهده وضعیت کلی کلاس‌ها و آزمون‌های فعال در داشبورد</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="step-card searchable-item rounded-xl bg-surface-container-lowest border border-outline-variant shadow-sm overflow-hidden transition-all duration-200">
+<button aria-expanded="false" class="accordion-trigger w-full flex items-center justify-between gap-4 p-5 md:p-6 text-right hover:bg-surface-container-low/50 transition-colors" type="button">
+<div class="flex items-center gap-4">
+<span class="w-10 h-10 rounded-xl bg-primary-fixed text-on-primary-fixed font-title-md text-title-md flex items-center justify-center shrink-0">۲</span>
+<div>
+<h2 class="font-title-lg text-title-lg text-on-surface">۲. شرکت در آزمون یا ایجاد آزمون</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 step-subtitle" data-manager="برنامه‌ریزی زمان‌بندی و نظارت بر برگزاری آزمون‌ها" data-student="ورود به محیط بدون حواس‌پرتی و ثبت پاسخ‌ها" data-teacher="طراحی سوال از بانک سوالات و انتشار آزمون">برنامه‌ریزی زمان‌بندی و نظارت بر برگزاری آزمون‌ها</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant accordion-icon transition-transform duration-200">expand_more</span>
+</button>
+<div class="accordion-content hidden px-5 md:px-6 pb-6 pt-2 border-t border-outline-variant/60">
+<div class="step-body font-body-md text-body-md text-on-surface-variant space-y-3" data-manager="&lt;p&gt;در بخش مدیریت آزمون‌ها می‌توانید بازه زمانی، نمره منفی، تصادفی‌سازی ترتیب سوالات و دسترسی کلاس‌ها را تنظیم و نظارت کنید.&lt;/p&gt;&lt;ul class='list-disc pr-5 space-y-1.5'&gt;&lt;li&gt;پایش زنده وضعیت حضور دانش‌آموزان در آزمون&lt;/li&gt;&lt;li&gt;مدیریت درخواست‌های تمدید زمان در شرایط اضطراری&lt;/li&gt;&lt;/ul&gt;" data-student="&lt;p&gt;در زمان مقرر روی دکمه «شروع آزمون» کلیک کنید. محیط آزمون به‌صورت تمام‌صفحه و بدون حواس‌پرتی باز می‌شود و تایمر معکوس در بالای صفحه نمایش داده خواهد شد.&lt;/p&gt;&lt;ul class='list-disc pr-5 space-y-1.5'&gt;&lt;li&gt;ذخیره خودکار پاسخ‌ها در لحظه&lt;/li&gt;&lt;li&gt;امکان نشانه‌گذاری سوالات برای مرور مجدد&lt;/li&gt;&lt;/ul&gt;" data-teacher="&lt;p&gt;برای ایجاد آزمون جدید، وارد بخش «آزمون‌ها» شوید. می‌توانید سوالات را به‌صورت دستی طراحی کنید یا از بانک سوالات استاندارد انتخاب نمایید.&lt;/p&gt;&lt;ul class='list-disc pr-5 space-y-1.5'&gt;&lt;li&gt;پشتیبانی از سوالات تستی، تشریحی و چندگزینه‌ای&lt;/li&gt;&lt;li&gt;تعیین بارم هر سوال و کلید پاسخنامه&lt;/li&gt;&lt;/ul&gt;">
+<p>در بخش مدیریت آزمون‌ها می‌توانید بازه زمانی، نمره منفی، تصادفی‌سازی ترتیب سوالات و دسترسی کلاس‌ها را تنظیم و نظارت کنید.</p>
+<ul class="list-disc pr-5 space-y-1.5">
+<li>پایش زنده وضعیت حضور دانش‌آموزان در آزمون</li>
+<li>مدیریت درخواست‌های تمدید زمان در شرایط اضطراری</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="step-card searchable-item rounded-xl bg-surface-container-lowest border border-outline-variant shadow-sm overflow-hidden transition-all duration-200">
+<button aria-expanded="false" class="accordion-trigger w-full flex items-center justify-between gap-4 p-5 md:p-6 text-right hover:bg-surface-container-low/50 transition-colors" type="button">
+<div class="flex items-center gap-4">
+<span class="w-10 h-10 rounded-xl bg-primary-fixed text-on-primary-fixed font-title-md text-title-md flex items-center justify-center shrink-0">۳</span>
+<div>
+<h2 class="font-title-lg text-title-lg text-on-surface">۳. مشاهده کارنامه و تحلیل‌ها</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 step-subtitle" data-manager="گزارش‌های جامع عملکرد کل مدرسه و مقایسه‌ها" data-student="دریافت کارنامه تحلیلی، تراز و پاسخنامه تشریحی" data-teacher="تصحیح سوالات تشریحی و تحلیل آماری کلاس">گزارش‌های جامع عملکرد کل مدرسه و مقایسه‌ها</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant accordion-icon transition-transform duration-200">expand_more</span>
+</button>
+<div class="accordion-content hidden px-5 md:px-6 pb-6 pt-2 border-t border-outline-variant/60">
+<div class="step-body font-body-md text-body-md text-on-surface-variant space-y-3" data-manager="&lt;p&gt;پس از اتمام آزمون، گزارش‌های تحلیلی شامل میانگین نمره هر پایه، نمودار توزیع نمرات و مقایسه عملکرد کلاس‌ها به‌صورت خودکار تولید می‌شود.&lt;/p&gt;&lt;ul class='list-disc pr-5 space-y-1.5'&gt;&lt;li&gt;خروجی اکسل و PDF از نتایج&lt;/li&gt;&lt;li&gt;شناسایی نقاط قوت و ضعف آموزشی در سطح مدرسه&lt;/li&gt;&lt;/ul&gt;" data-student="&lt;p&gt;بلافاصله پس از انتشار نتایج، می‌توانید کارنامه تحلیلی خود شامل نمره کل، رتبه در کلاس، نمودار پیشرفت و پاسخنامه تشریحی را مشاهده کنید.&lt;/p&gt;&lt;ul class='list-disc pr-5 space-y-1.5'&gt;&lt;li&gt;بررسی سوالات غلط و نزده&lt;/li&gt;&lt;li&gt;دانلود نسخه PDF کارنامه&lt;/li&gt;&lt;/ul&gt;" data-teacher="&lt;p&gt;سوالات تستی بلافاصله تصحیح می‌شوند. برای سوالات تشریحی می‌توانید پاسخ‌های ارسالی را در پنل بررسی و نمره‌دهی کنید تا کارنامه نهایی منتشر شود.&lt;/p&gt;&lt;ul class='list-disc pr-5 space-y-1.5'&gt;&lt;li&gt;مشاهده درصد پاسخگویی به هر سوال&lt;/li&gt;&lt;li&gt;ارسال بازخورد متنی برای هر دانش‌آموز&lt;/li&gt;&lt;/ul&gt;">
+<p>پس از اتمام آزمون، گزارش‌های تحلیلی شامل میانگین نمره هر پایه، نمودار توزیع نمرات و مقایسه عملکرد کلاس‌ها به‌صورت خودکار تولید می‌شود.</p>
+<ul class="list-disc pr-5 space-y-1.5">
+<li>خروجی اکسل و PDF از نتایج</li>
+<li>شناسایی نقاط قوت و ضعف آموزشی در سطح مدرسه</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<!-- Right/Side Column: Quick Tips Bento Card (4 cols) -->
+<aside class="lg:col-span-4 space-y-4">
+<div class="rounded-xl bg-surface-container-low border border-outline-variant p-6">
+<div class="flex items-center gap-2.5 text-primary mb-3">
+<span class="material-symbols-outlined">tips_and_updates</span>
+<h3 class="font-title-md text-title-md">نکات کلیدی موفقیت</h3>
+</div>
+<ul class="space-y-3 font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-[18px] mt-0.5 shrink-0">check_circle</span>
+<span>پیش از شروع آزمون، از پایداری اتصال اینترنت خود اطمینان حاصل کنید.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-[18px] mt-0.5 shrink-0">check_circle</span>
+<span>پاسخ‌های شما در آزمون‌یار به‌صورت خودکار هر ۱۰ ثانیه ذخیره می‌شوند.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-[18px] mt-0.5 shrink-0">check_circle</span>
+<span>برای تجربه بهتر در موبایل، از مرورگرهای به‌روز کروم یا سافاری استفاده کنید.</span>
+</li>
+</ul>
+</div>
+<div class="rounded-xl bg-surface-container-lowest border border-outline-variant p-6 shadow-sm">
+<h3 class="font-title-md text-title-md text-on-surface mb-2">نیاز به پشتیبانی دارید؟</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+              تیم پشتیبانی آزمون‌یار همه‌روزه از ساعت ۸ تا ۲۰ آماده پاسخگویی به سوالات شماست.
+            </p>
+<a class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface font-label-lg text-label-lg hover:bg-surface-container-low transition-colors" href="#contact">
+<span class="material-symbols-outlined text-[18px]">support_agent</span>
+<span>ارسال تیکت پشتیبانی</span>
+</a>
+</div>
+</aside>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="mt-14 pt-10 border-t border-outline-variant" id="faq">
+<div class="max-w-3xl mx-auto">
+<div class="text-center mb-8">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">سوالات متداول</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">پاسخ به پرسش‌های پرتکرار کاربران درباره نحوه کار با آزمون‌یار</p>
+</div>
+<div class="space-y-3" id="faq-list">
+<!-- FAQ 1 -->
+<div class="faq-item searchable-item rounded-xl bg-surface-container-lowest border border-outline-variant shadow-sm overflow-hidden">
+<button aria-expanded="false" class="accordion-trigger w-full flex items-center justify-between gap-4 p-5 text-right hover:bg-surface-container-low/50 transition-colors" type="button">
+<span class="font-title-md text-title-md text-on-surface">در صورت قطع شدن اینترنت حین آزمون، پاسخ‌های من از بین می‌رود؟</span>
+<span class="material-symbols-outlined text-on-surface-variant accordion-icon transition-transform duration-200">expand_more</span>
+</button>
+<div class="accordion-content hidden px-5 pb-5 pt-1 font-body-md text-body-md text-on-surface-variant border-t border-outline-variant/60">
+              خیر، تمامی پاسخ‌های انتخاب‌شده به‌صورت لحظه‌ای در حافظه موقت مرورگر و سرور ذخیره می‌شوند. پس از برقراری مجدد اینترنت می‌توانید از ادامه آزمون خود را تکمیل کنید.
+            </div>
+</div>
+<!-- FAQ 2 -->
+<div class="faq-item searchable-item rounded-xl bg-surface-container-lowest border border-outline-variant shadow-sm overflow-hidden">
+<button aria-expanded="false" class="accordion-trigger w-full flex items-center justify-between gap-4 p-5 text-right hover:bg-surface-container-low/50 transition-colors" type="button">
+<span class="font-title-md text-title-md text-on-surface">آیا امکان وارد کردن سوالات از فایل ورد یا اکسل وجود دارد؟</span>
+<span class="material-symbols-outlined text-on-surface-variant accordion-icon transition-transform duration-200">expand_more</span>
+</button>
+<div class="accordion-content hidden px-5 pb-5 pt-1 font-body-md text-body-md text-on-surface-variant border-t border-outline-variant/60">
+              بله، دبیران می‌توانند سوالات خود را طبق الگوی استاندارد در فایل اکسل آماده کرده و به‌صورت گروهی در بانک سوالات بارگذاری نمایند.
+            </div>
+</div>
+<!-- FAQ 3 -->
+<div class="faq-item searchable-item rounded-xl bg-surface-container-lowest border border-outline-variant shadow-sm overflow-hidden">
+<button aria-expanded="false" class="accordion-trigger w-full flex items-center justify-between gap-4 p-5 text-right hover:bg-surface-container-low/50 transition-colors" type="button">
+<span class="font-title-md text-title-md text-on-surface">کارنامه آزمون چه زمانی برای دانش‌آموزان قابل مشاهده است؟</span>
+<span class="material-symbols-outlined text-on-surface-variant accordion-icon transition-transform duration-200">expand_more</span>
+</button>
+<div class="accordion-content hidden px-5 pb-5 pt-1 font-body-md text-body-md text-on-surface-variant border-t border-outline-variant/60">
+              در آزمون‌های تستی، کارنامه بلافاصله پس از پایان زمان آزمون (یا تایید دبیر) نمایش داده می‌شود. در آزمون‌های تشریحی نیز پس از نمره‌دهی توسط دبیر، کارنامه منتشر خواهد شد.
+            </div>
+</div>
+<!-- FAQ 4 -->
+<div class="faq-item searchable-item rounded-xl bg-surface-container-lowest border border-outline-variant shadow-sm overflow-hidden">
+<button aria-expanded="false" class="accordion-trigger w-full flex items-center justify-between gap-4 p-5 text-right hover:bg-surface-container-low/50 transition-colors" type="button">
+<span class="font-title-md text-title-md text-on-surface">چگونه می‌توانم رمز عبور فراموش‌شده را بازیابی کنم؟</span>
+<span class="material-symbols-outlined text-on-surface-variant accordion-icon transition-transform duration-200">expand_more</span>
+</button>
+<div class="accordion-content hidden px-5 pb-5 pt-1 font-body-md text-body-md text-on-surface-variant border-t border-outline-variant/60">
+              در صفحه ورود، گزینه «فراموشی رمز عبور» را انتخاب کرده و شماره همراه ثبت‌شده خود را وارد کنید تا کد تایید برای شما پیامک شود.
+            </div>
+</div>
+</div>
+<p class="hidden text-center py-8 font-body-md text-body-md text-on-surface-variant" id="no-results-msg">
+          موردی مطابق با جستجوی شما یافت نشد.
+        </p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-outline-variant dark:border-outline bg-surface-container-low dark:bg-inverse-surface mt-auto">
+<div class="w-full py-8 px-6 max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<span class="font-title-lg text-title-lg text-primary dark:text-inverse-primary font-bold">آزمون‌یار</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant">© ۱۴۰۳ آزمون‌یار. تمامی حقوق محفوظ است.</span>
+</div>
+<nav class="flex flex-wrap items-center justify-center gap-6">
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#features">امکانات</a>
+<a class="font-label-md text-label-md text-primary dark:text-inverse-primary font-bold transition-colors duration-200" href="#guide">راهنمای کاربری</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#privacy">حریم خصوصی</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#contact">تماس با ما</a>
+</nav>
+</div>
+</footer>
+<script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn?.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Accordion logic
+    document.querySelectorAll('.accordion-trigger').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const isExpanded = trigger.getAttribute('aria-expanded') === 'true';
+        const content = trigger.nextElementSibling;
+        const icon = trigger.querySelector('.accordion-icon');
+
+        trigger.setAttribute('aria-expanded', String(!isExpanded));
+        content.classList.toggle('hidden');
+        icon?.classList.toggle('rotate-180');
+      });
+    });
+
+    // Role tabs logic
+    const roleTabs = document.querySelectorAll('.role-tab');
+    const stepSubtitles = document.querySelectorAll('.step-subtitle');
+    const stepBodies = document.querySelectorAll('.step-body');
+
+    roleTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const selectedRole = tab.getAttribute('data-role');
+
+        roleTabs.forEach(t => {
+          const isActive = t === tab;
+          t.setAttribute('aria-selected', String(isActive));
+          if (isActive) {
+            t.className = 'role-tab flex items-center gap-2 px-5 py-3 rounded-xl font-label-lg text-label-lg transition-all duration-200 bg-primary-container text-on-primary shadow-sm';
+          } else {
+            t.className = 'role-tab flex items-center gap-2 px-5 py-3 rounded-xl font-label-lg text-label-lg transition-all duration-200 bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container-low hover:text-primary';
+          }
+        });
+
+        stepSubtitles.forEach(sub => {
+          const text = sub.getAttribute(`data-${selectedRole}`);
+          if (text) sub.textContent = text;
+        });
+
+        stepBodies.forEach(body => {
+          const html = body.getAttribute(`data-${selectedRole}`);
+          if (html) body.innerHTML = html;
+        });
+      });
+    });
+
+    // Live search filtering
+    const searchInput = document.getElementById('guide-search');
+    const searchableItems = document.querySelectorAll('.searchable-item');
+    const noResultsMsg = document.getElementById('no-results-msg');
+
+    searchInput?.addEventListener('input', (e) => {
+      const query = e.target.value.trim();
+      let visibleCount = 0;
+
+      searchableItems.forEach(item => {
+        const text = item.textContent || '';
+        const matches = !query || text.includes(query);
+        item.classList.toggle('hidden', !matches);
+        if (matches) visibleCount++;
+      });
+
+      if (noResultsMsg) {
+        noResultsMsg.classList.toggle('hidden', visibleCount > 0);
+      }
+    });
+  </script>
+</body></html>

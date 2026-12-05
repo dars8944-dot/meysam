@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="fa"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ورود به سامانه | آزمون‌یار</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary-fixed": "#360f00",
+            "on-surface": "#131b2e",
+            "on-secondary-container": "#00217a",
+            "on-primary-fixed-variant": "#003ea8",
+            "tertiary-fixed-dim": "#ffb596",
+            "on-secondary-fixed": "#001453",
+            "secondary-fixed": "#dde1ff",
+            "secondary-fixed-dim": "#b8c4ff",
+            "error": "#ba1a1a",
+            "on-error": "#ffffff",
+            "secondary": "#3755c3",
+            "primary-fixed": "#dbe1ff",
+            "surface-container-highest": "#dae2fd",
+            "secondary-container": "#708cfd",
+            "primary-container": "#2563eb",
+            "surface-bright": "#faf8ff",
+            "on-background": "#131b2e",
+            "surface-container-low": "#f2f3ff",
+            "on-primary-fixed": "#00174b",
+            "tertiary-fixed": "#ffdbcd",
+            "surface-dim": "#d2d9f4",
+            "tertiary-container": "#bc4800",
+            "background": "#faf8ff",
+            "on-surface-variant": "#434655",
+            "surface": "#faf8ff",
+            "surface-container-lowest": "#ffffff",
+            "primary": "#004ac6",
+            "surface-container": "#eaedff",
+            "on-primary-container": "#eeefff",
+            "inverse-primary": "#b4c5ff",
+            "outline-variant": "#c3c6d7",
+            "on-primary": "#ffffff",
+            "surface-tint": "#0053db",
+            "on-error-container": "#93000a",
+            "primary-fixed-dim": "#b4c5ff",
+            "on-tertiary-fixed-variant": "#7d2d00",
+            "error-container": "#ffdad6",
+            "inverse-on-surface": "#eef0ff",
+            "on-tertiary-container": "#ffede6",
+            "on-tertiary": "#ffffff",
+            "on-secondary-fixed-variant": "#173bab",
+            "outline": "#737686",
+            "surface-container-high": "#e2e7ff",
+            "tertiary": "#943700",
+            "inverse-surface": "#283044",
+            "surface-variant": "#dae2fd",
+            "on-secondary": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin": "1.5rem",
+            "gutter": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Vazirmatn"],
+            "body-md": ["Vazirmatn"],
+            "title-lg": ["Vazirmatn"],
+            "body-lg": ["Vazirmatn"],
+            "headline-md": ["Vazirmatn"],
+            "title-md": ["Vazirmatn"],
+            "label-md": ["Vazirmatn"],
+            "body-sm": ["Vazirmatn"],
+            "label-lg": ["Vazirmatn"],
+            "headline-lg": ["Vazirmatn"],
+            "headline-sm": ["Vazirmatn"]
+          },
+          "fontSize": {
+            "label-sm": ["11px", { "lineHeight": "16px", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "title-lg": ["18px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "headline-md": ["24px", { "lineHeight": "36px", "fontWeight": "700" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "18px", "fontWeight": "500" }],
+            "body-sm": ["13px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+            "headline-lg": ["32px", { "lineHeight": "48px", "fontWeight": "700" }],
+            "headline-sm": ["20px", { "lineHeight": "30px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Vazirmatn', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex items-center justify-center p-space-md md:p-space-lg">
+<main class="w-full max-w-5xl bg-surface-container-lowest rounded-xl border border-outline-variant shadow-sm overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+<!-- Right Column: Login Form (RTL Primary) -->
+<section class="lg:col-span-6 p-space-lg md:p-space-xl flex flex-col justify-between">
+<div>
+<!-- Brand Logo -->
+<div class="flex items-center justify-between mb-space-xl">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-on-primary-container" data-icon="school" style="font-variation-settings: 'FILL' 1;">school</span>
+</div>
+<div>
+<span class="font-headline-sm text-headline-sm text-primary block">آزمون‌یار</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">سامانه هوشمند آزمون و ارزشیابی</span>
+</div>
+</div>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-base" data-icon="help_outline">help_outline</span>
+<span>راهنما</span>
+</a>
+</div>
+<!-- Page Heading -->
+<div class="mb-space-lg">
+<h1 class="font-headline-md text-headline-md text-on-surface mb-1">صفحه ورود کاربران</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">برای دسترسی به پنل آموزشی، نقش کاربری و مشخصات خود را وارد کنید.</p>
+</div>
+<!-- Role Selector Tabs -->
+<div aria-label="انتخاب نقش کاربری" class="bg-surface-container-low p-1 rounded-lg border border-outline-variant grid grid-cols-3 gap-1 mb-space-lg" role="tablist">
+<button aria-selected="true" class="role-tab py-2 px-3 rounded-lg font-label-lg text-label-lg bg-surface-container-lowest text-primary shadow-sm transition-all duration-200 flex items-center justify-center gap-1.5" data-role="student" role="tab" type="button">
+<span class="material-symbols-outlined text-lg" data-icon="person">person</span>
+<span>دانش‌آموز</span>
+</button>
+<button aria-selected="false" class="role-tab py-2 px-3 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all duration-200 flex items-center justify-center gap-1.5" data-role="teacher" role="tab" type="button">
+<span class="material-symbols-outlined text-lg" data-icon="co_present">co_present</span>
+<span>دبیر</span>
+</button>
+<button aria-selected="false" class="role-tab py-2 px-3 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all duration-200 flex items-center justify-center gap-1.5" data-role="admin" role="tab" type="button">
+<span class="material-symbols-outlined text-lg" data-icon="admin_panel_settings">admin_panel_settings</span>
+<span>مدیر اصلی</span>
+</button>
+</div>
+<!-- Subtle Error / Validation State Example -->
+<div class="mb-space-md p-3 rounded-lg bg-error-container border border-error/20 flex items-start gap-2.5 text-on-error-container" id="validation-banner" role="alert">
+<span class="material-symbols-outlined text-error text-lg shrink-0 mt-0.5" data-icon="error">error</span>
+<div class="flex-1">
+<p class="font-label-md text-label-md text-on-error-container">کد ملی یا رمز عبور وارد شده با اطلاعات سامانه مطابقت ندارد. لطفاً مجدداً بررسی کنید.</p>
+</div>
+<button aria-label="بستن پیام خطا" class="text-on-error-container/70 hover:text-on-error-container transition-colors" id="dismiss-error" type="button">
+<span class="material-symbols-outlined text-base" data-icon="close">close</span>
+</button>
+</div>
+<!-- Login Form -->
+<form class="space-y-space-md" id="login-form" novalidate="">
+<!-- Username / National ID -->
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="username">نام کاربری / کد ملی</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-lg pointer-events-none" data-icon="badge">badge</span>
+<input class="w-full h-10 pr-10 pl-3 rounded-lg border border-outline bg-surface-container-lowest text-on-surface font-body-md text-body-md text-right placeholder:text-outline/60 focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-all" dir="ltr" id="username" inputmode="numeric" name="username" placeholder="0012345678" type="text"/>
+</div>
+</div>
+<!-- Password -->
+<div>
+<div class="flex items-center justify-between mb-1.5">
+<label class="font-label-lg text-label-lg text-on-surface" for="password">رمز عبور</label>
+<a class="font-label-md text-label-md text-primary hover:text-on-primary-fixed-variant transition-colors" href="#">فراموشی رمز عبور؟</a>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-lg pointer-events-none" data-icon="lock">lock</span>
+<input class="w-full h-10 pr-10 pl-10 rounded-lg border border-error bg-surface-container-lowest text-on-surface font-body-md text-body-md text-right placeholder:text-outline/60 focus:outline-none focus:ring-2 focus:ring-error/30 focus:border-error transition-all" dir="ltr" id="password" name="password" placeholder="••••••••" type="password"/>
+<button aria-label="نمایش رمز عبور" class="absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant hover:text-on-surface transition-colors" id="toggle-password" type="button">
+<span class="material-symbols-outlined text-lg" data-icon="visibility">visibility</span>
+</button>
+</div>
+<p class="mt-1 font-label-sm text-label-sm text-error flex items-center gap-1" id="password-error">
+<span class="material-symbols-outlined text-sm" data-icon="info">info</span>
+<span>رمز عبور باید حداقل ۸ کاراکتر باشد.</span>
+</p>
+</div>
+<!-- Remember Me -->
+<div class="flex items-center justify-between pt-1">
+<label class="inline-flex items-center gap-2 cursor-pointer select-none">
+<input class="w-4 h-4 rounded border-outline text-primary-container focus:ring-primary-container" name="remember" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant">مرا به خاطر بسپار</span>
+</label>
+</div>
+<!-- Primary Submit Button -->
+<button class="w-full h-11 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg shadow-sm transition-all duration-200 active:scale-95 flex items-center justify-center gap-2" type="submit">
+<span>ورود به سامانه</span>
+<span class="material-symbols-outlined text-lg" data-icon="login">login</span>
+</button>
+</form>
+</div>
+<!-- Subtle Footer Note -->
+<div class="mt-space-xl pt-space-md border-t border-outline-variant flex items-center justify-between text-on-surface-variant">
+<span class="font-body-sm text-body-sm">© ۱۴۰۳ آزمون‌یار</span>
+<span class="font-label-sm text-label-sm">نسخه ۲.۴.۰</span>
+</div>
+</section>
+<!-- Left Column: Calm Academic Visual & Trust Panel -->
+<aside class="hidden lg:flex lg:col-span-6 bg-surface-container-low border-r border-outline-variant p-space-xl flex-col justify-between relative overflow-hidden">
+<div class="relative z-10">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm mb-space-md">
+<span class="material-symbols-outlined text-sm" data-icon="verified_user">verified_user</span>
+<span>محیط امن و بدون حواس‌پرتی</span>
+</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-2">ارزشیابی دقیق، تحلیل هوشمند پیشرفت تحصیلی</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">طراحی‌شده برای تمرکز کامل دانش‌آموزان در زمان آزمون و ارائه کارنامه‌های تحلیلی شفاف برای دبیران و مدیران آموزشی.</p>
+</div>
+<!-- Editorial Illustration -->
+<div class="my-space-lg rounded-xl overflow-hidden border border-outline-variant bg-surface-container-lowest shadow-sm">
+<img class="w-full h-64 object-cover" data-alt="A clean, minimalist modern illustration of an academic digital assessment workspace in a bright light-mode aesthetic. Soft cobalt blue, crisp white, and slate tones depict a calm student desk with a sleek tablet displaying structured analytics charts and geometric exam cards. Natural diffused daylight, institutional trust, high-clarity educational SaaS visual style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0mP6gT3fo-GhL_EmB2iy8xRoBBxygfdXsrAJsfxwGb3oHa0BvQq9rR2Thw3nKap_XxSLx7u5pWCe2nadpNrEA7FbK0AdUH4pp3qmWTz1S0FM-H4tp4KzXN8HaOR09qPxovgzBqylyvuDrtD61FfzSnCBvuTY12Z8QGTLuZOGezjLLfE_EM7g0gcKK21LGvtV00VVTa63XT9frjCa6N7cAl8aK3ORM74jIEXRFTOY"/>
+</div>
+<!-- Institutional Trust Metrics -->
+<div class="grid grid-cols-3 gap-space-md pt-space-md border-t border-outline-variant">
+<div>
+<div class="font-title-lg text-title-lg text-primary">۹۹.۹٪</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">پایداری در آزمون‌ها</div>
+</div>
+<div>
+<div class="font-title-lg text-title-lg text-primary">+۱۲۰ هزار</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">داوطلب فعال</div>
+</div>
+<div>
+<div class="font-title-lg text-title-lg text-primary">رمزنگاری</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">حفاظت از داده‌ها</div>
+</div>
+</div>
+</aside>
+</main>
+<script>
+    // Role selector tabs interaction
+    const roleTabs = document.querySelectorAll('.role-tab');
+    const usernameInput = document.getElementById('username');
+    const rolePlaceholders = {
+      student: '0012345678',
+      teacher: 'teacher_1403',
+      admin: 'admin_sys'
+    };
+
+    roleTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        roleTabs.forEach(t => {
+          t.setAttribute('aria-selected', 'false');
+          t.classList.remove('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+          t.classList.add('text-on-surface-variant');
+        });
+        tab.setAttribute('aria-selected', 'true');
+        tab.classList.add('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+        tab.classList.remove('text-on-surface-variant');
+        const role = tab.getAttribute('data-role');
+        usernameInput.placeholder = rolePlaceholders[role] || '0012345678';
+      });
+    });
+
+    // Password visibility toggle
+    const togglePasswordBtn = document.getElementById('toggle-password');
+    const passwordInput = document.getElementById('password');
+    togglePasswordBtn.addEventListener('click', () => {
+      const isPassword = passwordInput.type === 'password';
+      passwordInput.type = isPassword ? 'text' : 'password';
+      const icon = togglePasswordBtn.querySelector('.material-symbols-outlined');
+      icon.textContent = isPassword ? 'visibility_off' : 'visibility';
+    });
+
+    // Dismiss validation banner
+    const dismissBtn = document.getElementById('dismiss-error');
+    const validationBanner = document.getElementById('validation-banner');
+    if (dismissBtn && validationBanner) {
+      dismissBtn.addEventListener('click', () => {
+        validationBanner.classList.add('hidden');
+      });
+    }
+
+    // Clear password error styling on valid input
+    const passwordError = document.getElementById('password-error');
+    passwordInput.addEventListener('input', () => {
+      if (passwordInput.value.length >= 8) {
+        passwordInput.classList.remove('border-error', 'focus:ring-error/30', 'focus:border-error');
+        passwordInput.classList.add('border-outline', 'focus:ring-primary-container', 'focus:border-primary-container');
+        passwordError.classList.add('hidden');
+      } else {
+        passwordInput.classList.add('border-error', 'focus:ring-error/30', 'focus:border-error');
+        passwordInput.classList.remove('border-outline', 'focus:ring-primary-container', 'focus:border-primary-container');
+        passwordError.classList.remove('hidden');
+      }
+    });
+  </script>
+</body></html>

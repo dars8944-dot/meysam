@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="fa"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>آزمون‌یار | داشبورد مدیر اصلی</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary-fixed": "#360f00",
+            "on-surface": "#131b2e",
+            "on-secondary-container": "#00217a",
+            "on-primary-fixed-variant": "#003ea8",
+            "tertiary-fixed-dim": "#ffb596",
+            "on-secondary-fixed": "#001453",
+            "secondary-fixed": "#dde1ff",
+            "secondary-fixed-dim": "#b8c4ff",
+            "error": "#ba1a1a",
+            "on-error": "#ffffff",
+            "secondary": "#3755c3",
+            "primary-fixed": "#dbe1ff",
+            "surface-container-highest": "#dae2fd",
+            "secondary-container": "#708cfd",
+            "primary-container": "#2563eb",
+            "surface-bright": "#faf8ff",
+            "on-background": "#131b2e",
+            "surface-container-low": "#f2f3ff",
+            "on-primary-fixed": "#00174b",
+            "tertiary-fixed": "#ffdbcd",
+            "surface-dim": "#d2d9f4",
+            "tertiary-container": "#bc4800",
+            "background": "#faf8ff",
+            "on-surface-variant": "#434655",
+            "surface": "#faf8ff",
+            "surface-container-lowest": "#ffffff",
+            "primary": "#004ac6",
+            "surface-container": "#eaedff",
+            "on-primary-container": "#eeefff",
+            "inverse-primary": "#b4c5ff",
+            "outline-variant": "#c3c6d7",
+            "on-primary": "#ffffff",
+            "surface-tint": "#0053db",
+            "on-error-container": "#93000a",
+            "primary-fixed-dim": "#b4c5ff",
+            "on-tertiary-fixed-variant": "#7d2d00",
+            "error-container": "#ffdad6",
+            "inverse-on-surface": "#eef0ff",
+            "on-tertiary-container": "#ffede6",
+            "on-tertiary": "#ffffff",
+            "on-secondary-fixed-variant": "#173bab",
+            "outline": "#737686",
+            "surface-container-high": "#e2e7ff",
+            "tertiary": "#943700",
+            "inverse-surface": "#283044",
+            "surface-variant": "#dae2fd",
+            "on-secondary": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin": "1.5rem",
+            "gutter": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Vazirmatn"],
+            "body-md": ["Vazirmatn"],
+            "title-lg": ["Vazirmatn"],
+            "body-lg": ["Vazirmatn"],
+            "headline-md": ["Vazirmatn"],
+            "title-md": ["Vazirmatn"],
+            "label-md": ["Vazirmatn"],
+            "body-sm": ["Vazirmatn"],
+            "label-lg": ["Vazirmatn"],
+            "headline-lg": ["Vazirmatn"],
+            "headline-sm": ["Vazirmatn"]
+          },
+          "fontSize": {
+            "label-sm": ["11px", { "lineHeight": "16px", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "title-lg": ["18px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "headline-md": ["24px", { "lineHeight": "36px", "fontWeight": "700" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "18px", "fontWeight": "500" }],
+            "body-sm": ["13px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+            "headline-lg": ["32px", { "lineHeight": "48px", "fontWeight": "700" }],
+            "headline-sm": ["20px", { "lineHeight": "30px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Vazirmatn', sans-serif;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col">
+<div class="flex flex-1 min-h-screen">
+<!-- SideNavBar (RTL Right-Aligned) -->
+<aside class="hidden lg:flex flex-col justify-between w-64 h-screen sticky top-0 p-4 bg-surface-container-lowest border-l border-outline-variant shadow-sm z-30">
+<div class="flex flex-col gap-6">
+<!-- Brand Header -->
+<div class="flex items-center gap-3 px-2 pt-2">
+<div class="w-10 h-10 rounded-xl bg-primary-container flex items-center justify-center text-on-primary shadow-sm">
+<span class="material-symbols-outlined">school</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">آزمون‌یار</span>
+<span class="font-label-md text-label-md text-on-surface-variant">پنل مدیریت آموزشی</span>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav class="flex flex-col gap-1.5 mt-2">
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-primary font-bold border-r-2 border-primary pr-3 bg-surface-container-low transition-all duration-200 active:scale-98" href="#">
+<span class="material-symbols-outlined text-primary">dashboard</span>
+<span class="font-label-lg text-label-lg">داشبورد</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-on-surface-variant pr-3 hover:bg-surface-container-low hover:text-on-surface transition-all duration-200 active:scale-98" href="#">
+<span class="material-symbols-outlined">quiz</span>
+<span class="font-label-lg text-label-lg">آزمون‌ها</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-on-surface-variant pr-3 hover:bg-surface-container-low hover:text-on-surface transition-all duration-200 active:scale-98" href="#">
+<span class="material-symbols-outlined">library_books</span>
+<span class="font-label-lg text-label-lg">بانک سوالات</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-on-surface-variant pr-3 hover:bg-surface-container-low hover:text-on-surface transition-all duration-200 active:scale-98" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-label-lg text-label-lg">کارنامه و تحلیل</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-on-surface-variant pr-3 hover:bg-surface-container-low hover:text-on-surface transition-all duration-200 active:scale-98" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-label-lg text-label-lg">مدیریت کاربران</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-on-surface-variant pr-3 hover:bg-surface-container-low hover:text-on-surface transition-all duration-200 active:scale-98" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-lg text-label-lg">تنظیمات</span>
+</a>
+</nav>
+</div>
+<!-- Footer Tab -->
+<div class="pt-4 border-t border-outline-variant">
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-error pr-3 hover:bg-error-container/40 transition-all duration-200 active:scale-98" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-label-lg text-label-lg">خروج</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Wrapper -->
+<div class="flex-1 flex flex-col min-w-0">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-40 w-full bg-surface-container-lowest shadow-sm h-16">
+<div class="max-w-7xl mx-auto h-full px-4 md:px-6 flex items-center justify-between gap-4">
+<!-- Right Side: Mobile Menu & Breadcrumb -->
+<div class="flex items-center gap-3">
+<button aria-label="منو" class="lg:hidden p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-colors duration-200" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="font-title-lg text-title-lg text-primary font-bold lg:hidden">آزمون‌یار</span>
+<span class="lg:hidden text-outline-variant">‹</span>
+<nav aria-label="breadcrumb" class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-base">home</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">داشبورد</span>
+</nav>
+</div>
+</div>
+<!-- Left Side: Search, Notifications, Profile -->
+<div class="flex items-center gap-3 md:gap-4">
+<!-- Search Bar -->
+<div class="hidden sm:flex items-center relative w-56 md:w-72">
+<span class="material-symbols-outlined absolute right-3 text-on-surface-variant text-lg pointer-events-none">search</span>
+<input class="w-full h-10 pr-10 pl-4 rounded-lg border border-outline-variant bg-surface-container-low/50 font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-all" placeholder="جستجو در آزمون‌ها، کاربران..." type="text"/>
+</div>
+<!-- Notifications -->
+<button aria-label="اعلان‌ها" class="relative p-2 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-1.5 left-1.5 w-2 h-2 rounded-full bg-error"></span>
+</button>
+<!-- Profile -->
+<div class="flex items-center gap-2.5 pr-2 border-r border-outline-variant">
+<img alt="تصویر پروفایل کاربر" class="w-9 h-9 rounded-full object-cover border border-outline-variant" data-alt="A professional studio portrait of a calm, confident Iranian academic administrator in his late 30s wearing a crisp navy blazer over a light shirt, soft natural daylight, clean minimalist light-mode office background with subtle cool blue tones, high-key photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7EOHii5TMgFNPB9j2YnbeBgxvZbA8lmCwo5YsVjv-d2kn87RCz_-kPdkeQRDBvSNJU3XdvOZMFI_BSs7yo-z-NZlb35-NHS2WMV8HQpX84uSg_5ljQCEn90_bL4wDMCjaY_OVvJcjKLRSNbp_JxnFVcK8yXyANe25oLGBKXM_Lpo_vJsN-B_hbHB73atd42pvk94Ao3PdqUEP_3diTrpCxllFb1joDfnVQWSzN60"/>
+<div class="hidden md:flex flex-col text-right">
+<span class="font-label-md text-label-md text-on-surface font-semibold">دکتر علی رضایی</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">مدیر اصلی سیستم</span>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Dashboard Canvas -->
+<main class="flex-1 max-w-7xl w-full mx-auto p-4 md:p-6 flex flex-col gap-6">
+<!-- Page Header -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div>
+<h1 class="font-headline-md text-headline-md text-on-surface">داشبورد مدیر اصلی</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">نمای کلی وضعیت آموزشی، آزمون‌های فعال و عملکرد دانش‌آموزان</p>
+</div>
+<div class="flex items-center gap-3">
+<button class="px-4 py-2 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-label-lg text-label-lg hover:bg-surface-container-low transition-colors duration-200 flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-lg">download</span>
+<span>خروجی گزارش</span>
+</button>
+<button class="px-4 py-2 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors duration-200 flex items-center gap-2 shadow-sm" type="button">
+<span class="material-symbols-outlined text-lg">add</span>
+<span>ایجاد آزمون جدید</span>
+</button>
+</div>
+</div>
+<!-- 4 KPI Stat Cards -->
+<section class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 md:gap-6">
+<!-- KPI 1: کل دانش‌آموزان -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-6 shadow-sm flex flex-col justify-between gap-4">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface-variant">کل دانش‌آموزان</span>
+<div class="w-10 h-10 rounded-lg bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">group</span>
+</div>
+</div>
+<div class="flex items-end justify-between">
+<span class="font-headline-lg text-headline-lg text-on-surface tabular-nums">۱,۲۴۰</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm tabular-nums">
+<span class="material-symbols-outlined text-xs">trending_up</span>
+                +۱۲٪
+              </span>
+</div>
+</div>
+<!-- KPI 2: کل دبیران -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-6 shadow-sm flex flex-col justify-between gap-4">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface-variant">کل دبیران</span>
+<div class="w-10 h-10 rounded-lg bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">school</span>
+</div>
+</div>
+<div class="flex items-end justify-between">
+<span class="font-headline-lg text-headline-lg text-on-surface tabular-nums">۴۸</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm tabular-nums">
+                +۳ جدید
+              </span>
+</div>
+</div>
+<!-- KPI 3: کل آزمون‌ها -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-6 shadow-sm flex flex-col justify-between gap-4">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface-variant">کل آزمون‌ها</span>
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">quiz</span>
+</div>
+</div>
+<div class="flex items-end justify-between">
+<span class="font-headline-lg text-headline-lg text-on-surface tabular-nums">۳۱۵</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm tabular-nums">
+                +۱۸ این ماه
+              </span>
+</div>
+</div>
+<!-- KPI 4: آزمون‌های فعال -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-6 shadow-sm flex flex-col justify-between gap-4">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface-variant">آزمون‌های فعال</span>
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined">play_circle</span>
+</div>
+</div>
+<div class="flex items-end justify-between">
+<span class="font-headline-lg text-headline-lg text-on-surface tabular-nums">۱۲</span>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span>
+                در حال برگزاری
+              </span>
+</div>
+</div>
+</section>
+<!-- Bento Grid: Chart (8 cols) + Recent Activities (4 cols) -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+<!-- Performance Chart -->
+<div class="lg:col-span-8 bg-surface-container-lowest rounded-xl border border-outline-variant p-6 shadow-sm flex flex-col gap-6">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<div>
+<h2 class="font-title-lg text-title-lg text-on-surface">نمودار میانگین نمرات و مشارکت در آزمون‌ها</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">روند ماهانه از مهر تا خرداد (سال تحصیلی ۱۴۰۳-۱۴۰۴)</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-sm bg-primary-container"></span>
+<span class="font-label-md text-label-md text-on-surface-variant">میانگین نمرات</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-sm bg-secondary-container"></span>
+<span class="font-label-md text-label-md text-on-surface-variant">نرخ مشارکت</span>
+</div>
+</div>
+</div>
+<!-- Chart Canvas (RTL Bar + Trend Visual) -->
+<div class="relative h-64 flex items-end justify-between gap-2 sm:gap-4 pt-6 pb-2 border-b border-outline-variant">
+<!-- Horizontal Gridlines -->
+<div class="absolute inset-0 flex flex-col justify-between pointer-events-none pb-2 pt-6">
+<div class="border-b border-dashed border-outline-variant/60 w-full"></div>
+<div class="border-b border-dashed border-outline-variant/60 w-full"></div>
+<div class="border-b border-dashed border-outline-variant/60 w-full"></div>
+<div class="border-b border-dashed border-outline-variant/60 w-full"></div>
+</div>
+<!-- Month Bars (مهر تا خرداد) -->
+<div class="relative z-10 flex-1 flex flex-col items-center gap-2 h-full justify-end group">
+<div class="w-full max-w-10 flex items-end justify-center gap-1 h-full">
+<div class="w-3.5 bg-primary-container rounded-t-sm transition-all duration-300 group-hover:bg-primary" style="height: 68%;" title="میانگین: ۶۸٪"></div>
+<div class="w-3.5 bg-secondary-container rounded-t-sm transition-all duration-300 group-hover:bg-secondary" style="height: 82%;" title="مشارکت: ۸۲٪"></div>
+</div>
+</div>
+<div class="relative z-10 flex-1 flex flex-col items-center gap-2 h-full justify-end group">
+<div class="w-full max-w-10 flex items-end justify-center gap-1 h-full">
+<div class="w-3.5 bg-primary-container rounded-t-sm transition-all duration-300 group-hover:bg-primary" style="height: 72%;" title="میانگین: ۷۲٪"></div>
+<div class="w-3.5 bg-secondary-container rounded-t-sm transition-all duration-300 group-hover:bg-secondary" style="height: 85%;" title="مشارکت: ۸۵٪"></div>
+</div>
+</div>
+<div class="relative z-10 flex-1 flex flex-col items-center gap-2 h-full justify-end group">
+<div class="w-full max-w-10 flex items-end justify-center gap-1 h-full">
+<div class="w-3.5 bg-primary-container rounded-t-sm transition-all duration-300 group-hover:bg-primary" style="height: 75%;" title="میانگین: ۷۵٪"></div>
+<div class="w-3.5 bg-secondary-container rounded-t-sm transition-all duration-300 group-hover:bg-secondary" style="height: 88%;" title="مشارکت: ۸۸٪"></div>
+</div>
+</div>
+<div class="relative z-10 flex-1 flex flex-col items-center gap-2 h-full justify-end group">
+<div class="w-full max-w-10 flex items-end justify-center gap-1 h-full">
+<div class="w-3.5 bg-primary-container rounded-t-sm transition-all duration-300 group-hover:bg-primary" style="height: 81%;" title="میانگین: ۸۱٪"></div>
+<div class="w-3.5 bg-secondary-container rounded-t-sm transition-all duration-300 group-hover:bg-secondary" style="height: 92%;" title="مشارکت: ۹۲٪"></div>
+</div>
+</div>
+<div class="relative z-10 flex-1 flex flex-col items-center gap-2 h-full justify-end group">
+<div class="w-full max-w-10 flex items-end justify-center gap-1 h-full">
+<div class="w-3.5 bg-primary-container rounded-t-sm transition-all duration-300 group-hover:bg-primary" style="height: 77%;" title="میانگین: ۷۷٪"></div>
+<div class="w-3.5 bg-secondary-container rounded-t-sm transition-all duration-300 group-hover:bg-secondary" style="height: 86%;" title="مشارکت: ۸۶٪"></div>
+</div>
+</div>
+<div class="relative z-10 flex-1 flex flex-col items-center gap-2 h-full justify-end group">
+<div class="w-full max-w-10 flex items-end justify-center gap-1 h-full">
+<div class="w-3.5 bg-primary-container rounded-t-sm transition-all duration-300 group-hover:bg-primary" style="height: 84%;" title="میانگین: ۸۴٪"></div>
+<div class="w-3.5 bg-secondary-container rounded-t-sm transition-all duration-300 group-hover:bg-secondary" style="height: 90%;" title="مشارکت: ۹۰٪"></div>
+</div>
+</div>
+<div class="relative z-10 flex-1 flex flex-col items-center gap-2 h-full justify-end group">
+<div class="w-full max-w-10 flex items-end justify-center gap-1 h-full">
+<div class="w-3.5 bg-primary-container rounded-t-sm transition-all duration-300 group-hover:bg-primary" style="height: 79%;" title="میانگین: ۷۹٪"></div>
+<div class="w-3.5 bg-secondary-container rounded-t-sm transition-all duration-300 group-hover:bg-secondary" style="height: 84%;" title="مشارکت: ۸۴٪"></div>
+</div>
+</div>
+<div class="relative z-10 flex-1 flex flex-col items-center gap-2 h-full justify-end group">
+<div class="w-full max-w-10 flex items-end justify-center gap-1 h-full">
+<div class="w-3.5 bg-primary-container rounded-t-sm transition-all duration-300 group-hover:bg-primary" style="height: 88%;" title="میانگین: ۸۸٪"></div>
+<div class="w-3.5 bg-secondary-container rounded-t-sm transition-all duration-300 group-hover:bg-secondary" style="height: 94%;" title="مشارکت: ۹۴٪"></div>
+</div>
+</div>
+<div class="relative z-10 flex-1 flex flex-col items-center gap-2 h-full justify-end group">
+<div class="w-full max-w-10 flex items-end justify-center gap-1 h-full">
+<div class="w-3.5 bg-primary-container rounded-t-sm transition-all duration-300 group-hover:bg-primary" style="height: 91%;" title="میانگین: ۹۱٪"></div>
+<div class="w-3.5 bg-secondary-container rounded-t-sm transition-all duration-300 group-hover:bg-secondary" style="height: 96%;" title="مشارکت: ۹۶٪"></div>
+</div>
+</div>
+</div>
+<!-- X-Axis Labels -->
+<div class="flex items-center justify-between gap-2 sm:gap-4 text-center">
+<span class="flex-1 font-label-md text-label-md text-on-surface-variant">مهر</span>
+<span class="flex-1 font-label-md text-label-md text-on-surface-variant">آبان</span>
+<span class="flex-1 font-label-md text-label-md text-on-surface-variant">آذر</span>
+<span class="flex-1 font-label-md text-label-md text-on-surface-variant">دی</span>
+<span class="flex-1 font-label-md text-label-md text-on-surface-variant">بهمن</span>
+<span class="flex-1 font-label-md text-label-md text-on-surface-variant">اسفند</span>
+<span class="flex-1 font-label-md text-label-md text-on-surface-variant">فروردین</span>
+<span class="flex-1 font-label-md text-label-md text-on-surface-variant">اردیبهشت</span>
+<span class="flex-1 font-label-md text-label-md text-on-surface-variant">خرداد</span>
+</div>
+</div>
+<!-- Recent Activities Feed -->
+<div class="lg:col-span-4 bg-surface-container-lowest rounded-xl border border-outline-variant p-6 shadow-sm flex flex-col gap-5">
+<div class="flex items-center justify-between">
+<h2 class="font-title-lg text-title-lg text-on-surface">فعالیت‌های اخیر</h2>
+<a class="font-label-md text-label-md text-primary hover:underline" href="#">مشاهده همه</a>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex items-start gap-3 pb-4 border-b border-outline-variant/60">
+<div class="w-9 h-9 rounded-lg bg-primary-fixed flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-lg">quiz</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<p class="font-body-sm text-body-sm text-on-surface">آزمون <span class="font-semibold">ریاضی گسسته</span> توسط دبیر محمدی منتشر شد.</p>
+<span class="font-label-sm text-label-sm text-on-surface-variant">۱۰ دقیقه پیش</span>
+</div>
+</div>
+<div class="flex items-start gap-3 pb-4 border-b border-outline-variant/60">
+<div class="w-9 h-9 rounded-lg bg-secondary-fixed flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-lg">person_add</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<p class="font-body-sm text-body-sm text-on-surface"><span class="font-semibold">۲۴ دانش‌آموز جدید</span> در پایه دوازدهم ثبت‌نام شدند.</p>
+<span class="font-label-sm text-label-sm text-on-surface-variant">۱ ساعت پیش</span>
+</div>
+</div>
+<div class="flex items-start gap-3 pb-4 border-b border-outline-variant/60">
+<div class="w-9 h-9 rounded-lg bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-lg">analytics</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<p class="font-body-sm text-body-sm text-on-surface">کارنامه نهایی <span class="font-semibold">فیزیک ۳</span> پردازش و تایید شد.</p>
+<span class="font-label-sm text-label-sm text-on-surface-variant">۳ ساعت پیش</span>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<div class="w-9 h-9 rounded-lg bg-tertiary-fixed flex items-center justify-center text-tertiary shrink-0">
+<span class="material-symbols-outlined text-lg">library_books</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<p class="font-body-sm text-body-sm text-on-surface">۴۵ سوال جدید به <span class="font-semibold">بانک سوالات شیمی</span> اضافه شد.</p>
+<span class="font-label-sm text-label-sm text-on-surface-variant">دیروز</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Quick-Access Table of Active Exams -->
+<section class="bg-surface-container-lowest rounded-xl border border-outline-variant shadow-sm overflow-hidden">
+<div class="p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-outline-variant">
+<div>
+<h2 class="font-title-lg text-title-lg text-on-surface">آزمون‌های فعال و پیش‌رو</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">دسترسی سریع به وضعیت برگزاری و شرکت‌کنندگان</p>
+</div>
+<a class="font-label-lg text-label-lg text-primary hover:underline flex items-center gap-1" href="#">
+<span>مدیریت همه آزمون‌ها</span>
+<span class="material-symbols-outlined text-base">chevron_left</span>
+</a>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-right border-collapse">
+<thead>
+<tr class="bg-surface-container-low border-b border-outline-variant">
+<th class="py-3.5 px-6 font-label-md text-label-md text-on-surface-variant">نام آزمون</th>
+<th class="py-3.5 px-6 font-label-md text-label-md text-on-surface-variant">دبیر مربوطه</th>
+<th class="py-3.5 px-6 font-label-md text-label-md text-on-surface-variant">تاریخ و زمان</th>
+<th class="py-3.5 px-6 font-label-md text-label-md text-on-surface-variant">شرکت‌کنندگان</th>
+<th class="py-3.5 px-6 font-label-md text-label-md text-on-surface-variant">وضعیت</th>
+<th class="py-3.5 px-6 font-label-md text-label-md text-on-surface-variant text-left">عملیات</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant">
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-4 px-6 font-body-md text-body-md text-on-surface font-medium">آزمون جامع ریاضی گسسته</td>
+<td class="py-4 px-6 font-body-md text-body-md text-on-surface-variant">استاد حمید محمدی</td>
+<td class="py-4 px-6 font-body-sm text-body-sm text-on-surface-variant tabular-nums">۱۴۰۳/۱۲/۱۵ - ۱۰:۰۰</td>
+<td class="py-4 px-6 font-body-md text-body-md text-on-surface tabular-nums">۱۴۲ نفر</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+                      در حال برگزاری
+                    </span>
+</td>
+<td class="py-4 px-6 text-left">
+<button aria-label="مشاهده جزئیات" class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" type="button">
+<span class="material-symbols-outlined text-lg">visibility</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-4 px-6 font-body-md text-body-md text-on-surface font-medium">فیزیک دوازدهم - فصل سوم</td>
+<td class="py-4 px-6 font-body-md text-body-md text-on-surface-variant">دکتر سارا کریمی</td>
+<td class="py-4 px-6 font-body-sm text-body-sm text-on-surface-variant tabular-nums">۱۴۰۳/۱۲/۱۵ - ۱۴:۳۰</td>
+<td class="py-4 px-6 font-body-md text-body-md text-on-surface tabular-nums">۹۸ نفر</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+                      در حال برگزاری
+                    </span>
+</td>
+<td class="py-4 px-6 text-left">
+<button aria-label="مشاهده جزئیات" class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" type="button">
+<span class="material-symbols-outlined text-lg">visibility</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-4 px-6 font-body-md text-body-md text-on-surface font-medium">شیمی آلی - ارزشیابی مستمر</td>
+<td class="py-4 px-6 font-body-md text-body-md text-on-surface-variant">مهندس رضا نادری</td>
+<td class="py-4 px-6 font-body-sm text-body-sm text-on-surface-variant tabular-nums">۱۴۰۳/۱۲/۱۶ - ۰۹:۰۰</td>
+<td class="py-4 px-6 font-body-md text-body-md text-on-surface tabular-nums">۱۱۵ نفر</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+                      زمان‌بندی شده
+                    </span>
+</td>
+<td class="py-4 px-6 text-left">
+<button aria-label="مشاهده جزئیات" class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" type="button">
+<span class="material-symbols-outlined text-lg">visibility</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-4 px-6 font-body-md text-body-md text-on-surface font-medium">ادبیات فارسی - قرابت معنایی</td>
+<td class="py-4 px-6 font-body-md text-body-md text-on-surface-variant">استاد مریم حسینی</td>
+<td class="py-4 px-6 font-body-sm text-body-sm text-on-surface-variant tabular-nums">۱۴۰۳/۱۲/۱۴ - ۱۱:۰۰</td>
+<td class="py-4 px-6 font-body-md text-body-md text-on-surface tabular-nums">۲۱۰ نفر</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+                      تکمیل شده
+                    </span>
+</td>
+<td class="py-4 px-6 text-left">
+<button aria-label="مشاهده جزئیات" class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" type="button">
+<span class="material-symbols-outlined text-lg">visibility</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-outline-variant bg-surface-container-low mt-auto">
+<div class="w-full py-8 px-6 max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+<p class="font-body-sm text-body-sm text-on-surface-variant">© ۱۴۰۳ آزمون‌یار. تمامی حقوق محفوظ است.</p>
+<nav class="flex flex-wrap items-center gap-6">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">امکانات</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">راهنمای کاربری</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">حریم خصوصی</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">تماس با ما</a>
+</nav>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "آزمون‌یار | سامانه هوشمند برگزاری آزمون‌های آنلاین",
+  "description": "پلتفرم جامع ارزیابی، مدیریت آزمون، بانک سؤالات و تحلیل عملکرد تحصیلی ویژه مدارس و آموزشگاه‌ها",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
